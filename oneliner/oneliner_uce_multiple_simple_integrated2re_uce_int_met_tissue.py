@@ -10,16 +10,13 @@ import numpy as np
 
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-# from simple_code import preprocessing
 from preprocessing import preprocessing_metadata
 from simple_code.compute_embeddings_scvi_scanvi_uce import compute_embeddings_scvi_scanvi_uce as ce
 from harmony.test_harmony_cells import run_harmony_correction_simple, run_harmony_correction_with_original_x
 from simple_code import knn_plot_test_simple
-# from simple_code.knn_plot_table_integrated import create_results_table
 from simple_code.knn_plot_table_simple import create_results_table
 from simple_code.pavlin_preprocess_anndata import process_single_anndata
 from simple_code.pavlin_plot_on_top_anndata import transform_tsne_single
-# from simple_code.knn_plot_test_integrated_plot import compute_knn_tsne_simple_with_transformation_plots
 from simple_code.knn_plot_test_integrated_plot_met import compute_knn_tsne_simple_with_transformation_plots
 
 from anndata import AnnData
