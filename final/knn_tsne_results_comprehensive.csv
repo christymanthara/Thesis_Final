@@ -1,0 +1,13 @@
+Source Comparison,Pavlin t-SNE,pca,pca_harmony,scANVI,scVI,uce,umap
+Liver1 vs Liver2,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+macosko_2015 vs shekhar_2016,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+hrvatin_2018 vs chen_2017,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+baron_2016h vs segerstolpe_transformed,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+segerstolpe_transformed vs muraro_transformed,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+muraro_transformed vs xin_2016,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+xin_2016 vs wang_transformed,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+SmallIntestine1 vs SmallIntestine2,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Lung1 vs Lung2,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Testis2 vs Testis1,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Ovary1 vs Ovary2,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Uterus1 vs Uterus2,N/A,N/A,N/A,N/A,N/A,N/A,N/A

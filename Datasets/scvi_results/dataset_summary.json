@@ -1,0 +1,48 @@
+{
+  "dataset_shape": [
+    4363,
+    12295
+  ],
+  "n_genes": 12295,
+  "n_cells": 4363,
+  "n_cell_types": 14,
+  "n_batches": 2,
+  "cell_types": [
+    "luteal cells(Ovary)",
+    "Ovarian vascular surface endothelium cell(Ovary)",
+    "Stroma cell (Ovary)",
+    "Cumulus cell_Ube2c high(Ovary)",
+    "Large luteal cell(Ovary)",
+    "Macrophage_Lyz2 high(Ovary)",
+    "Cumulus cell_Car14 high(Ovary)",
+    "Ovarian surface epithelium cell(Ovary)",
+    "Thecal cell(Ovary)",
+    "Granulosa cell_Kctd14 high(Ovary)",
+    "Cumulus cell_Nupr1 high(Ovary)",
+    "Granulosa cell_Inhba high(Ovary)",
+    "Small luteal cell(Ovary)",
+    "Marcrophage_Cd74 high(Ovary)"
+  ],
+  "batch_names": [
+    "Ovary_1",
+    "Ovary_2"
+  ],
+  "scVI_embedding_dims": 30,
+  "scANVI_embedding_dims": 30,
+  "cell_type_counts": {
+    "Cumulus cell_Car14 high(Ovary)": 602,
+    "Small luteal cell(Ovary)": 558,
+    "luteal cells(Ovary)": 523,
+    "Stroma cell (Ovary)": 484,
+    "Thecal cell(Ovary)": 473,
+    "Cumulus cell_Ube2c high(Ovary)": 407,
+    "Cumulus cell_Nupr1 high(Ovary)": 274,
+    "Granulosa cell_Kctd14 high(Ovary)": 241,
+    "Granulosa cell_Inhba high(Ovary)": 236,
+    "Large luteal cell(Ovary)": 206,
+    "Ovarian vascular surface endothelium cell(Ovary)": 153,
+    "Macrophage_Lyz2 high(Ovary)": 87,
+    "Ovarian surface epithelium cell(Ovary)": 84,
+    "Marcrophage_Cd74 high(Ovary)": 35
+  }
+}

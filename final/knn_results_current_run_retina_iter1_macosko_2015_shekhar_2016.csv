@@ -1,0 +1,2 @@
+Source Comparison,Metadata,uce,pca,scANVI,scVI,umap,pca_harmony,Pavlin t-SNE
+macosko_2015 vs shekhar_2016,Ref: mouse_retina(44808) | Query: mouse_retina(26830),0.997,0.998,0.999,0.988,0.962,0.977,0.996

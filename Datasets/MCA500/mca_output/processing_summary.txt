@@ -1,0 +1,121 @@
+MOUSE CELL ATLAS - PROCESSING SUMMARY
+==================================================
+
+Final merged dataset: 241,900 cells × 38,318 genes
+Number of tissues: 41
+Number of batches: 67
+Number of cell types: 796
+
+Tissue distribution:
+  Bone-Marrow_c-kit: 26,483 cells
+  Trophoblast-Stem-Cell: 19,489 cells
+  Testis: 14,005 cells
+  MammaryGland.Lactation: 13,538 cells
+  Embryonic-Stem-Cell: 9,991 cells
+  Neonatal-Calvaria: 7,964 cells
+  Bone_Marrow_Mesenchyme: 7,365 cells
+  Mesenchymal-Stem-Cell-Cultured: 7,319 cells
+  Peripheral_Blood: 6,960 cells
+  Lung: 6,940 cells
+  Small-Intestine: 6,684 cells
+  Fetal_Lung: 6,453 cells
+  Neonatal-Rib: 6,262 cells
+  Fetal_Stomache: 6,192 cells
+  Fetal_Intestine: 6,076 cells
+  MammaryGland.Virgin: 5,380 cells
+  MammaryGland.Pregnancy: 4,909 cells
+  Neonatal-Muscle: 4,873 cells
+  MammaryGland.Involution: 4,821 cells
+  Liver: 4,685 cells
+  Kidney: 4,673 cells
+  NeonatalPancreas: 4,571 cells
+  Fetal_Brain: 4,369 cells
+  Ovary: 4,363 cells
+  Placenta: 4,346 cells
+  Thymus: 4,289 cells
+  Brain: 4,038 cells
+  Neonatal-Heart: 3,948 cells
+  Uterus: 3,739 cells
+  Pancreas: 3,610 cells
+  Male_Fetal_Gonad: 3,472 cells
+  Neonatal-Skin: 3,392 cells
+  Embryonic-Mesenchyme: 2,771 cells
+  Bladder: 2,746 cells
+  Fetal-Liver: 2,699 cells
+  Prostate: 2,505 cells
+  Stomach: 2,389 cells
+  Spleen: 1,970 cells
+  Muscle: 1,102 cells
+  Bone-Marrow: 510 cells
+  Fetal_Kidney: 9 cells
+
+Files saved:
+  - Final merged: mca_merged_final.h5ad
+  - Individual tissues: individual_tissues/ directory
+  - Number of individual tissue files: 66
+    • Bladder.h5ad
+    • BoneMarrow1.h5ad
+    • BoneMarrowcKit1.h5ad
+    • BoneMarrowcKit2.h5ad
+    • BoneMarrowcKit3.h5ad
+    • Brain1.h5ad
+    • Brain2.h5ad
+    • EmbryonicMesenchymeE14_5.h5ad
+    • EmbryonicStemCells.h5ad
+    • FetalBrain.h5ad
+    • FetalIntestine.h5ad
+    • FetalLiverE14_1.h5ad
+    • FetalLung.h5ad
+    • FetalMaleGonad.h5ad
+    • FetalStomach.h5ad
+    • Kidney2.h5ad
+    • Liver1.h5ad
+    • Liver2.h5ad
+    • Lung1.h5ad
+    • Lung2.h5ad
+    • Lung3.h5ad
+    • MammaryGland_Involution1.h5ad
+    • MammaryGland_Involution2.h5ad
+    • MammaryGland_Lactation1.h5ad
+    • MammaryGland_Lactation2.h5ad
+    • MammaryGland_Pregnancy.h5ad
+    • MammaryGland_Virgin1.h5ad
+    • MammaryGland_Virgin2.h5ad
+    • MammaryGland_Virgin3.h5ad
+    • MammaryGland_Virgin4.h5ad
+    • MesenchymalStemCells.h5ad
+    • MesenchymalStemCellsPrimary.h5ad
+    • Muscle.h5ad
+    • NeonatalCalvaria1.h5ad
+    • NeonatalCalvaria2.h5ad
+    • NeonatalHeart.h5ad
+    • NeonatalMuscle1.h5ad
+    • NeonatalMuscle2.h5ad
+    • NeonatalPancreas.h5ad
+    • NeonatalRib1.h5ad
+    • NeonatalRib2.h5ad
+    • NeonatalRib3.h5ad
+    • NeonatalSkin.h5ad
+    • Ovary1.h5ad
+    • Ovary2.h5ad
+    • Pancreas.h5ad
+    • PeripheralBlood1.h5ad
+    • PeripheralBlood2.h5ad
+    • PeripheralBlood3.h5ad
+    • PeripheralBlood5.h5ad
+    • PeripheralBlood6.h5ad
+    • PlacentaE14_1.h5ad
+    • PlacentaE14_2.h5ad
+    • Prostate1.h5ad
+    • Prostate2.h5ad
+    • SmallIntestine1.h5ad
+    • SmallIntestine2.h5ad
+    • SmallIntestine3.h5ad
+    • Spleen.h5ad
+    • Stomach.h5ad
+    • Testis1.h5ad
+    • Testis2.h5ad
+    • Thymus1.h5ad
+    • TrophoblastStemCells.h5ad
+    • Uterus1.h5ad
+    • Uterus2.h5ad

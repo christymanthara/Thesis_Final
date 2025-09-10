@@ -1,0 +1,2 @@
+Source Comparison,Metadata,pca,scANVI,scVI,umap,pca_harmony
+Testis2 vs Testis1,Ref: mouse_Testis(11789) | Query: mouse_Testis(2216),0.250,0.702,0.292,0.141,0.274

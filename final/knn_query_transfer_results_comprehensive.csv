@@ -1,0 +1,13 @@
+Source Comparison,Pavlin t-SNE,pca,pca_harmony,scANVI,scVI,uce,umap
+Liver1 vs Liver2,0.134,0.452,0.456,0.310,0.126,0.375,0.134
+macosko_2015 vs shekhar_2016,0.996,0.998,0.977,0.999,0.988,0.997,0.962
+hrvatin_2018 vs chen_2017,0.527,0.981,0.971,0.983,0.943,0.656,0.809
+baron_2016h vs segerstolpe_transformed,0.952,0.932,0.961,0.968,0.950,0.841,0.631
+segerstolpe_transformed vs muraro_transformed,0.963,0.952,0.957,0.962,0.957,0.827,0.613
+muraro_transformed vs xin_2016,0.867,0.975,0.534,0.820,0.797,0.851,0.395
+xin_2016 vs wang_transformed,0.689,0.976,0.954,0.954,0.933,0.580,0.777
+SmallIntestine1 vs SmallIntestine2,0.436,0.847,0.549,0.655,0.519,0.384,0.344
+Lung1 vs Lung2,0.610,0.949,0.937,0.962,0.907,0.844,0.671
+Testis2 vs Testis1,0.147,0.250,0.274,0.702,0.292,0.158,0.141
+Ovary1 vs Ovary2,0.180,0.781,0.793,0.908,0.708,0.541,0.759
+Uterus1 vs Uterus2,0.114,0.538,0.521,0.398,0.296,0.244,0.198

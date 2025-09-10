@@ -1,0 +1,2 @@
+Source Comparison,Metadata,pca,scANVI,scVI,umap,pca_harmony
+Lung1 vs Lung2,Ref: mouse_Lung(2512) | Query: mouse_Lung(1414),0.949,0.962,0.907,0.671,0.937

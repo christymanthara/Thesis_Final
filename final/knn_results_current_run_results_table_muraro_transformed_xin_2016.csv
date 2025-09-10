@@ -1,0 +1,2 @@
+Source Comparison,Metadata,pca,scANVI,scVI,umap,pca_harmony
+muraro_transformed vs xin_2016,Ref: human_pancreas(2122) | Query: human_pancreas(1492),0.975,0.820,0.797,0.395,0.534

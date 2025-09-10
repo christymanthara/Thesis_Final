@@ -1,0 +1,379 @@
+analysis_timestamp,tissue,context,cell_type,reference_dataset,reference_count,query_dataset,query_count,total_count,reference_percentage,query_percentage,reference_total_cells,query_total_cells,comparison_id
+2025-07-19 17:57:37,pancreas,integrated,Alpha cells,baron_2016h,2326,xin_2016,886,3212,72.4159402241594,27.584059775840597,8569,1492,pancreas_integrated_baron_2016h_vs_xin_2016
+2025-07-19 17:57:37,pancreas,integrated,Beta cells,baron_2016h,2525,xin_2016,472,2997,84.25091758425091,15.749082415749083,8569,1492,pancreas_integrated_baron_2016h_vs_xin_2016
+2025-07-19 17:57:37,pancreas,integrated,Ductal cells,baron_2016h,1077,xin_2016,0,1077,100.0,0.0,8569,1492,pancreas_integrated_baron_2016h_vs_xin_2016
+2025-07-19 17:57:37,pancreas,integrated,Acinar cells,baron_2016h,958,xin_2016,0,958,100.0,0.0,8569,1492,pancreas_integrated_baron_2016h_vs_xin_2016
+2025-07-19 17:57:37,pancreas,integrated,Delta cells,baron_2016h,601,xin_2016,49,650,92.46153846153847,7.538461538461538,8569,1492,pancreas_integrated_baron_2016h_vs_xin_2016
+2025-07-19 17:57:37,pancreas,integrated,PaSC,baron_2016h,457,xin_2016,0,457,100.0,0.0,8569,1492,pancreas_integrated_baron_2016h_vs_xin_2016
+2025-07-19 17:57:37,pancreas,integrated,PP cells,baron_2016h,255,xin_2016,85,340,75.0,25.0,8569,1492,pancreas_integrated_baron_2016h_vs_xin_2016
+2025-07-19 17:57:37,pancreas,integrated,Endothelial cell,baron_2016h,252,xin_2016,0,252,100.0,0.0,8569,1492,pancreas_integrated_baron_2016h_vs_xin_2016
+2025-07-19 17:57:37,pancreas,integrated,Other,baron_2016h,118,xin_2016,0,118,100.0,0.0,8569,1492,pancreas_integrated_baron_2016h_vs_xin_2016
+2025-07-15 11:10:28,Uterus,integrated,Stromal cell_Hsd11b2 high(Uterus),uterus1_2018,561,uterus2_2018,2,563,99.64476021314388,0.3552397868561279,2035,1065,Uterus_integrated_uterus1_2018_vs_uterus2_2018
+2025-07-15 11:10:28,Uterus,integrated,Stromal cell_Ccl11 high(Uterus),uterus1_2018,485,uterus2_2018,4,489,99.18200408997954,0.81799591002045,2035,1065,Uterus_integrated_uterus1_2018_vs_uterus2_2018
+2025-07-15 11:10:28,Uterus,integrated,Stromal cell_Cxcl14 high(Uterus),uterus1_2018,4,uterus2_2018,441,445,0.8988764044943821,99.1011235955056,2035,1065,Uterus_integrated_uterus1_2018_vs_uterus2_2018
+2025-07-15 11:10:28,Uterus,integrated,Stromal cell_Has1 high(Uterus),uterus1_2018,261,uterus2_2018,7,268,97.38805970149254,2.6119402985074625,2035,1065,Uterus_integrated_uterus1_2018_vs_uterus2_2018
+2025-07-15 11:10:28,Uterus,integrated,Macrophage(Uterus),uterus1_2018,91,uterus2_2018,156,247,36.84210526315789,63.1578947368421,2035,1065,Uterus_integrated_uterus1_2018_vs_uterus2_2018
+2025-07-15 11:10:28,Uterus,integrated,Endothelial cell_Tm4sf1 high(Uterus),uterus1_2018,8,uterus2_2018,228,236,3.389830508474576,96.61016949152544,2035,1065,Uterus_integrated_uterus1_2018_vs_uterus2_2018
+2025-07-15 11:10:28,Uterus,integrated,Glandular epithelium_Sprr2f high(Uterus),uterus1_2018,182,uterus2_2018,5,187,97.32620320855617,2.6737967914438503,2035,1065,Uterus_integrated_uterus1_2018_vs_uterus2_2018
+2025-07-15 11:10:28,Uterus,integrated,NK cell(Uterus),uterus1_2018,160,uterus2_2018,26,186,86.02150537634408,13.978494623655912,2035,1065,Uterus_integrated_uterus1_2018_vs_uterus2_2018
+2025-07-15 11:10:28,Uterus,integrated,Dendritic cell(Uterus),uterus1_2018,69,uterus2_2018,62,131,52.67175572519084,47.32824427480916,2035,1065,Uterus_integrated_uterus1_2018_vs_uterus2_2018
+2025-07-15 11:10:28,Uterus,integrated,Stromal cell_Gm23935 high(Uterus),uterus1_2018,87,uterus2_2018,3,90,96.66666666666669,3.333333333333333,2035,1065,Uterus_integrated_uterus1_2018_vs_uterus2_2018
+2025-07-15 11:10:28,Uterus,integrated,Monocyte(Uterus),uterus1_2018,64,uterus2_2018,14,78,82.05128205128204,17.94871794871795,2035,1065,Uterus_integrated_uterus1_2018_vs_uterus2_2018
+2025-07-15 11:10:28,Uterus,integrated,Granulocyte(Uterus),uterus1_2018,26,uterus2_2018,50,76,34.21052631578947,65.78947368421053,2035,1065,Uterus_integrated_uterus1_2018_vs_uterus2_2018
+2025-07-15 11:10:28,Uterus,integrated,Muscle cell_Pcp4 high(Uterus),uterus1_2018,7,uterus2_2018,27,34,20.588235294117645,79.41176470588235,2035,1065,Uterus_integrated_uterus1_2018_vs_uterus2_2018
+2025-07-15 11:10:28,Uterus,integrated,Endothelial cell_Cldn5 high(Uterus),uterus1_2018,7,uterus2_2018,22,29,24.13793103448276,75.86206896551724,2035,1065,Uterus_integrated_uterus1_2018_vs_uterus2_2018
+2025-07-15 11:10:28,Uterus,integrated,Keratinocyte(Uterus),uterus1_2018,9,uterus2_2018,16,25,36.0,64.0,2035,1065,Uterus_integrated_uterus1_2018_vs_uterus2_2018
+2025-07-15 11:10:28,Uterus,integrated,B cell(Uterus),uterus1_2018,14,uterus2_2018,2,16,87.5,12.5,2035,1065,Uterus_integrated_uterus1_2018_vs_uterus2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,T cell_Ccl5 high(Small-Intestine),smallIntestine1_2018,648,smallIntestine2_2018,8,656,98.78048780487804,1.2195121951219512,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,T cell_Cd7 high(Small-Intestine),smallIntestine1_2018,604,smallIntestine2_2018,5,609,99.17898193760264,0.8210180623973727,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,B cell_Jchain high(Small-Intestine),smallIntestine1_2018,39,smallIntestine2_2018,539,578,6.747404844290658,93.25259515570934,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,Erythroblast(Small-Intestine),smallIntestine1_2018,535,smallIntestine2_2018,1,536,99.81343283582088,0.1865671641791044,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,Epithelial cell_Kcne3 high(Small-Intestine),smallIntestine1_2018,98,smallIntestine2_2018,235,333,29.429429429429423,70.57057057057057,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,Epithelium of small intestinal villi_Fabp1 high(Small-Intestine),smallIntestine1_2018,77,smallIntestine2_2018,244,321,23.98753894080997,76.01246105919003,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,Epithelium of small intestinal villi_Fabp6 high(Small-Intestine),smallIntestine1_2018,47,smallIntestine2_2018,209,256,18.359375,81.640625,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,T cell_Icos high(Small-Intestine),smallIntestine1_2018,194,smallIntestine2_2018,22,216,89.81481481481481,10.185185185185183,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,Paneth cell(Small-Intestine),smallIntestine1_2018,163,smallIntestine2_2018,46,209,77.99043062200957,22.00956937799043,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,Epithelium of small intestinal villi_Gm23935 high(Small-Intestine),smallIntestine1_2018,202,smallIntestine2_2018,4,206,98.05825242718448,1.9417475728155336,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,Columnar epithelium(Small-Intestine),smallIntestine1_2018,140,smallIntestine2_2018,60,200,70.0,30.0,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,B cell_Ms4a1 high(Small-Intestine),smallIntestine1_2018,86,smallIntestine2_2018,53,139,61.87050359712231,38.1294964028777,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,B cell_Ighd high(Small-Intestine),smallIntestine1_2018,94,smallIntestine2_2018,16,110,85.45454545454545,14.545454545454543,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,Macrophage_Apoe high(Small-Intestine),smallIntestine1_2018,1,smallIntestine2_2018,107,108,0.9259259259259258,99.07407407407408,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,Epithelium of small intestinal villi_S100g high(Small-Intestine),smallIntestine1_2018,96,smallIntestine2_2018,0,96,100.0,0.0,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,B cell_Igkv12-46 high(Small-Intestine),smallIntestine1_2018,88,smallIntestine2_2018,4,92,95.65217391304348,4.3478260869565215,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,Macrophage_G0s2 high(Small-Intestine),smallIntestine1_2018,86,smallIntestine2_2018,0,86,100.0,0.0,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,Epithelium of small intestinal villi_mt-Nd1 high(Small-Intestine),smallIntestine1_2018,46,smallIntestine2_2018,28,74,62.16216216216216,37.83783783783784,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,T cell_Ms4a4b high(Small-Intestine),smallIntestine1_2018,60,smallIntestine2_2018,0,60,100.0,0.0,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,Dendrtic cell_Cst3 high(Small-Intestine),smallIntestine1_2018,16,smallIntestine2_2018,36,52,30.76923076923077,69.23076923076923,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,Dendritic cell_Siglech high(Small-Intestine),smallIntestine1_2018,44,smallIntestine2_2018,6,50,88.0,12.0,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,Epithelial cell_Sh2d6 high(Small-Intestine),smallIntestine1_2018,11,smallIntestine2_2018,18,29,37.93103448275862,62.06896551724138,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,S cell_Chgb high(Small-Intestine),smallIntestine1_2018,18,smallIntestine2_2018,6,24,75.0,25.0,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,Stromal cell_Dcn high(Small-Intestine),smallIntestine1_2018,14,smallIntestine2_2018,5,19,73.68421052631578,26.31578947368421,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,S cell_Gip high(Small-Intestine),smallIntestine1_2018,9,smallIntestine2_2018,9,18,50.0,50.0,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,Stromal cell_Adamdec1 high(Small-Intestine),smallIntestine1_2018,6,smallIntestine2_2018,10,16,37.5,62.5,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,Mast cell(Small-Intestine),smallIntestine1_2018,9,smallIntestine2_2018,0,9,100.0,0.0,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-12 11:34:22,Small-Intestine,Small-Intestine_iter1,Macrophage_Cxcl2 high(Small-Intestine),smallIntestine1_2018,7,smallIntestine2_2018,0,7,100.0,0.0,3438,1671,Small-Intestine_Small-Intestine_iter1_smallIntestine1_2018_vs_smallIntestine2_2018
+2025-07-11 09:25:21,Liver,Liver_iter1,Endothelial cell(Liver),liver1_2018,1196,liver2_2018,0,1196,100.0,0.0,4424,261,Liver_Liver_iter1_liver1_2018_vs_liver2_2018
+2025-07-11 09:25:21,Liver,Liver_iter1,Kuppfer cell(Liver),liver1_2018,1040,liver2_2018,6,1046,99.4263862332696,0.5736137667304015,4424,261,Liver_Liver_iter1_liver1_2018_vs_liver2_2018
+2025-07-11 09:25:21,Liver,Liver_iter1,Erythroblast_Hbb-bs high(Liver),liver1_2018,554,liver2_2018,1,555,99.81981981981984,0.1801801801801801,4424,261,Liver_Liver_iter1_liver1_2018_vs_liver2_2018
+2025-07-11 09:25:21,Liver,Liver_iter1,Dendritic cell_Cst3 high(Liver),liver1_2018,416,liver2_2018,6,422,98.5781990521327,1.4218009478672986,4424,261,Liver_Liver_iter1_liver1_2018_vs_liver2_2018
+2025-07-11 09:25:21,Liver,Liver_iter1,T cell_Trbc2 high(Liver),liver1_2018,218,liver2_2018,1,219,99.54337899543378,0.45662100456621,4424,261,Liver_Liver_iter1_liver1_2018_vs_liver2_2018
+2025-07-11 09:25:21,Liver,Liver_iter1,Granulocyte(Liver),liver1_2018,194,liver2_2018,0,194,100.0,0.0,4424,261,Liver_Liver_iter1_liver1_2018_vs_liver2_2018
+2025-07-11 09:25:21,Liver,Liver_iter1,Macrophage_Chil3 high(Liver),liver1_2018,190,liver2_2018,1,191,99.47643979057592,0.5235602094240838,4424,261,Liver_Liver_iter1_liver1_2018_vs_liver2_2018
+2025-07-11 09:25:21,Liver,Liver_iter1,Hepatocyte_Fabp1 high(Liver),liver1_2018,9,liver2_2018,140,149,6.04026845637584,93.95973154362416,4424,261,Liver_Liver_iter1_liver1_2018_vs_liver2_2018
+2025-07-11 09:25:21,Liver,Liver_iter1,Pericentral (PC) hepatocytes(Liver),liver1_2018,118,liver2_2018,1,119,99.15966386554622,0.8403361344537815,4424,261,Liver_Liver_iter1_liver1_2018_vs_liver2_2018
+2025-07-11 09:25:21,Liver,Liver_iter1,T cell_Gzma high(Liver),liver1_2018,114,liver2_2018,0,114,100.0,0.0,4424,261,Liver_Liver_iter1_liver1_2018_vs_liver2_2018
+2025-07-11 09:25:21,Liver,Liver_iter1,Epithelia cell_Spp1 high(Liver),liver1_2018,21,liver2_2018,78,99,21.21212121212121,78.78787878787878,4424,261,Liver_Liver_iter1_liver1_2018_vs_liver2_2018
+2025-07-11 09:25:21,Liver,Liver_iter1,B cell_Fcmr high(Liver),liver1_2018,97,liver2_2018,0,97,100.0,0.0,4424,261,Liver_Liver_iter1_liver1_2018_vs_liver2_2018
+2025-07-11 09:25:21,Liver,Liver_iter1,Dendritic cell_Siglech high(Liver),liver1_2018,89,liver2_2018,1,90,98.88888888888889,1.1111111111111112,4424,261,Liver_Liver_iter1_liver1_2018_vs_liver2_2018
+2025-07-11 09:25:21,Liver,Liver_iter1,Erythroblast_Hbb-bt high(Liver),liver1_2018,62,liver2_2018,0,62,100.0,0.0,4424,261,Liver_Liver_iter1_liver1_2018_vs_liver2_2018
+2025-07-11 09:25:21,Liver,Liver_iter1,B cell_Jchain high(Liver),liver1_2018,39,liver2_2018,4,43,90.69767441860463,9.30232558139535,4424,261,Liver_Liver_iter1_liver1_2018_vs_liver2_2018
+2025-07-11 09:25:21,Liver,Liver_iter1,Periportal (PP) hepatocyte(Liver),liver1_2018,23,liver2_2018,3,26,88.46153846153845,11.538461538461538,4424,261,Liver_Liver_iter1_liver1_2018_vs_liver2_2018
+2025-07-11 09:25:21,Liver,Liver_iter1,Stromal cell(Liver),liver1_2018,7,liver2_2018,11,18,38.88888888888889,61.11111111111112,4424,261,Liver_Liver_iter1_liver1_2018_vs_liver2_2018
+2025-07-11 09:25:21,Liver,Liver_iter1,Hepatocyte_mt-Nd4 high(Liver),liver1_2018,16,liver2_2018,0,16,100.0,0.0,4424,261,Liver_Liver_iter1_liver1_2018_vs_liver2_2018
+2025-07-11 09:25:21,Liver,Liver_iter1,Epithelial cell(Liver),liver1_2018,7,liver2_2018,8,15,46.66666666666666,53.333333333333336,4424,261,Liver_Liver_iter1_liver1_2018_vs_liver2_2018
+2025-07-11 09:25:21,Liver,Liver_iter1,Neutrophil_Ngp high(Liver),liver1_2018,14,liver2_2018,0,14,100.0,0.0,4424,261,Liver_Liver_iter1_liver1_2018_vs_liver2_2018
+2025-07-11 08:50:31,Testis,Testis_iter1,Elongating spermatid(Testis),testis2_2018,4282,testis1_2018,44,4326,98.9828941285252,1.0171058714748036,11789,2216,Testis_Testis_iter1_testis2_2018_vs_testis1_2018
+2025-07-11 08:50:31,Testis,Testis_iter1,Spermatocyte_Calm2 high(Testis),testis2_2018,1019,testis1_2018,40,1059,96.22285174693108,3.777148253068933,11789,2216,Testis_Testis_iter1_testis2_2018_vs_testis1_2018
+2025-07-11 08:50:31,Testis,Testis_iter1,Spermatogonia_1700001P01Rik high(Testis),testis2_2018,983,testis1_2018,4,987,99.59473150962512,0.4052684903748734,11789,2216,Testis_Testis_iter1_testis2_2018_vs_testis1_2018
+2025-07-11 08:50:31,Testis,Testis_iter1,Spermatids_Cst13 high(Testis),testis2_2018,660,testis1_2018,170,830,79.51807228915662,20.48192771084337,11789,2216,Testis_Testis_iter1_testis2_2018_vs_testis1_2018
+2025-07-11 08:50:31,Testis,Testis_iter1,Spermatocyte_Slc2a3 high(Testis),testis2_2018,189,testis1_2018,627,816,23.161764705882355,76.83823529411765,11789,2216,Testis_Testis_iter1_testis2_2018_vs_testis1_2018
+2025-07-11 08:50:31,Testis,Testis_iter1,Spermatocyte_Mesp1 high(Testis),testis2_2018,769,testis1_2018,13,782,98.3375959079284,1.6624040920716114,11789,2216,Testis_Testis_iter1_testis2_2018_vs_testis1_2018
+2025-07-11 08:50:31,Testis,Testis_iter1,Spermatids_Tnp1 high(Testis),testis2_2018,651,testis1_2018,105,756,86.11111111111111,13.88888888888889,11789,2216,Testis_Testis_iter1_testis2_2018_vs_testis1_2018
+2025-07-11 08:50:31,Testis,Testis_iter1,Spermatids_1700016P04Rik high(Testis),testis2_2018,643,testis1_2018,12,655,98.1679389312977,1.8320610687022905,11789,2216,Testis_Testis_iter1_testis2_2018_vs_testis1_2018
+2025-07-11 08:50:31,Testis,Testis_iter1,Preleptotene spermatogonia(Testis),testis2_2018,602,testis1_2018,35,637,94.5054945054945,5.494505494505495,11789,2216,Testis_Testis_iter1_testis2_2018_vs_testis1_2018
+2025-07-11 08:50:31,Testis,Testis_iter1,Spermatocyte_Cabs1 high(Testis),testis2_2018,375,testis1_2018,153,528,71.02272727272727,28.97727272727273,11789,2216,Testis_Testis_iter1_testis2_2018_vs_testis1_2018
+2025-07-11 08:50:31,Testis,Testis_iter1,Spermatocyte_1700001F09Rik high(Testis),testis2_2018,67,testis1_2018,434,501,13.373253493013973,86.62674650698602,11789,2216,Testis_Testis_iter1_testis2_2018_vs_testis1_2018
+2025-07-11 08:50:31,Testis,Testis_iter1,Pre-Sertoli cell_Cst9 high(Testis),testis2_2018,445,testis1_2018,20,465,95.6989247311828,4.301075268817205,11789,2216,Testis_Testis_iter1_testis2_2018_vs_testis1_2018
+2025-07-11 08:50:31,Testis,Testis_iter1,Leydig cell(Testis),testis2_2018,437,testis1_2018,25,462,94.5887445887446,5.411255411255411,11789,2216,Testis_Testis_iter1_testis2_2018_vs_testis1_2018
+2025-07-11 08:50:31,Testis,Testis_iter1,Spermatids_Hmgb4 high(Testis),testis2_2018,89,testis1_2018,240,329,27.0516717325228,72.94832826747721,11789,2216,Testis_Testis_iter1_testis2_2018_vs_testis1_2018
+2025-07-11 08:50:31,Testis,Testis_iter1,Sertoli cell(Testis),testis2_2018,213,testis1_2018,56,269,79.182156133829,20.817843866171003,11789,2216,Testis_Testis_iter1_testis2_2018_vs_testis1_2018
+2025-07-11 08:50:31,Testis,Testis_iter1,Macrophage_Lyz2 high(Testis),testis2_2018,177,testis1_2018,28,205,86.34146341463415,13.658536585365855,11789,2216,Testis_Testis_iter1_testis2_2018_vs_testis1_2018
+2025-07-11 08:50:31,Testis,Testis_iter1,Spermatogonia_Tbc1d23 high(Testis),testis2_2018,67,testis1_2018,113,180,37.22222222222222,62.77777777777778,11789,2216,Testis_Testis_iter1_testis2_2018_vs_testis1_2018
+2025-07-11 08:50:31,Testis,Testis_iter1,Erythroblast_Hbb-bs high(Testis),testis2_2018,38,testis1_2018,81,119,31.93277310924369,68.0672268907563,11789,2216,Testis_Testis_iter1_testis2_2018_vs_testis1_2018
+2025-07-11 08:50:31,Testis,Testis_iter1,Pre-Sertoli cell_Ctsl high(Testis),testis2_2018,83,testis1_2018,16,99,83.83838383838383,16.161616161616163,11789,2216,Testis_Testis_iter1_testis2_2018_vs_testis1_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,AT2 Cell(Lung),lung1_2018,928,lung2_2018,365,1293,71.77107501933489,28.22892498066512,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,B Cell(Lung),lung1_2018,167,lung2_2018,130,297,56.22895622895623,43.77104377104377,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Alveolar macrophage_Ear2 high(Lung),lung1_2018,181,lung2_2018,111,292,61.98630136986301,38.013698630136986,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,T Cell_Cd8b1 high(Lung),lung1_2018,211,lung2_2018,70,281,75.08896797153025,24.91103202846975,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Stromal cell_Dcn high(Lung),lung1_2018,121,lung2_2018,28,149,81.20805369127517,18.79194630872483,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Plasmacytoid dendritic cell(Lung),lung1_2018,79,lung2_2018,58,137,57.66423357664233,42.33576642335766,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,NK Cell(Lung),lung1_2018,64,lung2_2018,59,123,52.03252032520326,47.96747967479675,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,AT1 Cell(Lung),lung1_2018,83,lung2_2018,40,123,67.47967479674797,32.52032520325203,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Stromal cell_Inmt high(Lung),lung1_2018,83,lung2_2018,34,117,70.94017094017094,29.059829059829063,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Interstitial macrophage(Lung),lung1_2018,57,lung2_2018,54,111,51.35135135135135,48.64864864864865,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Endothelial cell_Tmem100 high(Lung),lung1_2018,54,lung2_2018,48,102,52.94117647058824,47.05882352941176,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Dendritic cell_Naaa high(Lung),lung1_2018,58,lung2_2018,32,90,64.44444444444444,35.55555555555556,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Eosinophil granulocyte(Lung),lung1_2018,42,lung2_2018,44,86,48.837209302325576,51.16279069767442,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Conventional dendritic cell_Mgl2 high(Lung),lung1_2018,46,lung2_2018,39,85,54.11764705882353,45.88235294117647,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Nuocyte(Lung),lung1_2018,41,lung2_2018,35,76,53.94736842105263,46.05263157894737,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Endothelial cell_Kdr high(Lung),lung1_2018,40,lung2_2018,31,71,56.33802816901409,43.66197183098591,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Conventional dendritic cell_Gngt2 high(Lung),lung1_2018,32,lung2_2018,39,71,45.07042253521127,54.929577464788736,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Clara Cell(Lung),lung1_2018,20,lung2_2018,40,60,33.33333333333333,66.66666666666666,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Ciliated cell(Lung),lung1_2018,17,lung2_2018,41,58,29.310344827586203,70.6896551724138,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Neutrophil granulocyte(Lung),lung1_2018,32,lung2_2018,18,50,64.0,36.0,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Endothelial cells_Vwf high(Lung),lung1_2018,28,lung2_2018,15,43,65.11627906976744,34.88372093023256,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Stromal cell_Acta2 high(Lung),lung1_2018,26,lung2_2018,13,39,66.66666666666666,33.33333333333333,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Dividing T cells(Lung),lung1_2018,25,lung2_2018,7,32,78.125,21.875,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Dividing cells(Lung),lung1_2018,11,lung2_2018,17,28,39.285714285714285,60.71428571428571,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Alveolar macrophage_Pclaf high(Lung),lung1_2018,10,lung2_2018,13,23,43.47826086956522,56.52173913043478,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Ig−producing B cell(Lung),lung1_2018,18,lung2_2018,4,22,81.81818181818183,18.181818181818183,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Dividing dendritic cells(Lung),lung1_2018,11,lung2_2018,9,20,55.00000000000001,45.0,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Conventional dendritic cell_Tubb5 high(Lung),lung1_2018,5,lung2_2018,10,15,33.33333333333333,66.66666666666666,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Conventional dendritic cell_H2-M2 high(Lung),lung1_2018,8,lung2_2018,3,11,72.72727272727273,27.27272727272727,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Monocyte progenitor cell(Lung),lung1_2018,8,lung2_2018,3,11,72.72727272727273,27.27272727272727,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:17:01,Lung,Lung_iter1,Basophil(Lung),lung1_2018,6,lung2_2018,4,10,60.0,40.0,2512,1414,Lung_Lung_iter1_lung1_2018_vs_lung2_2018
+2025-07-11 08:03:29,Uterus,Uterus_iter1,Stromal cell_Hsd11b2 high(Uterus),uterus1_2018,561,uterus2_2018,2,563,99.64476021314388,0.3552397868561279,2035,1065,Uterus_Uterus_iter1_uterus1_2018_vs_uterus2_2018
+2025-07-11 08:03:29,Uterus,Uterus_iter1,Stromal cell_Ccl11 high(Uterus),uterus1_2018,485,uterus2_2018,4,489,99.18200408997954,0.81799591002045,2035,1065,Uterus_Uterus_iter1_uterus1_2018_vs_uterus2_2018
+2025-07-11 08:03:29,Uterus,Uterus_iter1,Stromal cell_Cxcl14 high(Uterus),uterus1_2018,4,uterus2_2018,441,445,0.8988764044943821,99.1011235955056,2035,1065,Uterus_Uterus_iter1_uterus1_2018_vs_uterus2_2018
+2025-07-11 08:03:29,Uterus,Uterus_iter1,Stromal cell_Has1 high(Uterus),uterus1_2018,261,uterus2_2018,7,268,97.38805970149254,2.6119402985074625,2035,1065,Uterus_Uterus_iter1_uterus1_2018_vs_uterus2_2018
+2025-07-11 08:03:29,Uterus,Uterus_iter1,Macrophage(Uterus),uterus1_2018,91,uterus2_2018,156,247,36.84210526315789,63.1578947368421,2035,1065,Uterus_Uterus_iter1_uterus1_2018_vs_uterus2_2018
+2025-07-11 08:03:29,Uterus,Uterus_iter1,Endothelial cell_Tm4sf1 high(Uterus),uterus1_2018,8,uterus2_2018,228,236,3.389830508474576,96.61016949152544,2035,1065,Uterus_Uterus_iter1_uterus1_2018_vs_uterus2_2018
+2025-07-11 08:03:29,Uterus,Uterus_iter1,Glandular epithelium_Sprr2f high(Uterus),uterus1_2018,182,uterus2_2018,5,187,97.32620320855617,2.6737967914438503,2035,1065,Uterus_Uterus_iter1_uterus1_2018_vs_uterus2_2018
+2025-07-11 08:03:29,Uterus,Uterus_iter1,NK cell(Uterus),uterus1_2018,160,uterus2_2018,26,186,86.02150537634408,13.978494623655912,2035,1065,Uterus_Uterus_iter1_uterus1_2018_vs_uterus2_2018
+2025-07-11 08:03:29,Uterus,Uterus_iter1,Dendritic cell(Uterus),uterus1_2018,69,uterus2_2018,62,131,52.67175572519084,47.32824427480916,2035,1065,Uterus_Uterus_iter1_uterus1_2018_vs_uterus2_2018
+2025-07-11 08:03:29,Uterus,Uterus_iter1,Stromal cell_Gm23935 high(Uterus),uterus1_2018,87,uterus2_2018,3,90,96.66666666666669,3.333333333333333,2035,1065,Uterus_Uterus_iter1_uterus1_2018_vs_uterus2_2018
+2025-07-11 08:03:29,Uterus,Uterus_iter1,Monocyte(Uterus),uterus1_2018,64,uterus2_2018,14,78,82.05128205128204,17.94871794871795,2035,1065,Uterus_Uterus_iter1_uterus1_2018_vs_uterus2_2018
+2025-07-11 08:03:29,Uterus,Uterus_iter1,Granulocyte(Uterus),uterus1_2018,26,uterus2_2018,50,76,34.21052631578947,65.78947368421053,2035,1065,Uterus_Uterus_iter1_uterus1_2018_vs_uterus2_2018
+2025-07-11 08:03:29,Uterus,Uterus_iter1,Muscle cell_Pcp4 high(Uterus),uterus1_2018,7,uterus2_2018,27,34,20.588235294117645,79.41176470588235,2035,1065,Uterus_Uterus_iter1_uterus1_2018_vs_uterus2_2018
+2025-07-11 08:03:29,Uterus,Uterus_iter1,Endothelial cell_Cldn5 high(Uterus),uterus1_2018,7,uterus2_2018,22,29,24.13793103448276,75.86206896551724,2035,1065,Uterus_Uterus_iter1_uterus1_2018_vs_uterus2_2018
+2025-07-11 08:03:29,Uterus,Uterus_iter1,Keratinocyte(Uterus),uterus1_2018,9,uterus2_2018,16,25,36.0,64.0,2035,1065,Uterus_Uterus_iter1_uterus1_2018_vs_uterus2_2018
+2025-07-11 08:03:29,Uterus,Uterus_iter1,B cell(Uterus),uterus1_2018,14,uterus2_2018,2,16,87.5,12.5,2035,1065,Uterus_Uterus_iter1_uterus1_2018_vs_uterus2_2018
+2025-07-11 06:14:55,brain,brain_iter1,Neuron,hrvatin_2018,15223,chen_2017,2315,17538,86.80009123047098,13.199908769529022,48266,9687,brain_brain_iter1_hrvatin_2018_vs_chen_2017
+2025-07-11 06:14:55,brain,brain_iter1,Oligodendrocyte,hrvatin_2018,8630,chen_2017,3541,12171,70.90625256757868,29.09374743242133,48266,9687,brain_brain_iter1_hrvatin_2018_vs_chen_2017
+2025-07-11 06:14:55,brain,brain_iter1,Microglia,hrvatin_2018,10158,chen_2017,724,10882,93.34681124793237,6.653188752067635,48266,9687,brain_brain_iter1_hrvatin_2018_vs_chen_2017
+2025-07-11 06:14:55,brain,brain_iter1,Astrocyte,hrvatin_2018,7039,chen_2017,1148,8187,85.97776963478687,14.022230365213142,48266,9687,brain_brain_iter1_hrvatin_2018_vs_chen_2017
+2025-07-11 06:14:55,brain,brain_iter1,OPC,hrvatin_2018,1826,chen_2017,1792,3618,50.469872857932565,49.53012714206744,48266,9687,brain_brain_iter1_hrvatin_2018_vs_chen_2017
+2025-07-11 06:14:55,brain,brain_iter1,Endothelial cell,hrvatin_2018,3450,chen_2017,0,3450,100.0,0.0,48266,9687,brain_brain_iter1_hrvatin_2018_vs_chen_2017
+2025-07-11 06:14:55,brain,brain_iter1,Pericyte,hrvatin_2018,782,chen_2017,0,782,100.0,0.0,48266,9687,brain_brain_iter1_hrvatin_2018_vs_chen_2017
+2025-07-11 06:14:55,brain,brain_iter1,Macrophage,hrvatin_2018,537,chen_2017,167,704,76.2784090909091,23.72159090909091,48266,9687,brain_brain_iter1_hrvatin_2018_vs_chen_2017
+2025-07-11 06:14:55,brain,brain_iter1,Muscle cell,hrvatin_2018,621,chen_2017,0,621,100.0,0.0,48266,9687,brain_brain_iter1_hrvatin_2018_vs_chen_2017
+2025-07-11 02:05:57,retina,retina_iter1,Bipolar cells,macosko_2015,6285,shekhar_2016,23494,29779,21.10547701400316,78.89452298599684,44808,26830,retina_retina_iter1_macosko_2015_vs_shekhar_2016
+2025-07-11 02:05:57,retina,retina_iter1,Rods,macosko_2015,29400,shekhar_2016,91,29491,99.69143128412058,0.3085687158794208,44808,26830,retina_retina_iter1_macosko_2015_vs_shekhar_2016
+2025-07-11 02:05:57,retina,retina_iter1,Amacrine cells,macosko_2015,4426,shekhar_2016,252,4678,94.61308251389482,5.3869174861051725,44808,26830,retina_retina_iter1_macosko_2015_vs_shekhar_2016
+2025-07-11 02:05:57,retina,retina_iter1,Muller glia,macosko_2015,1624,shekhar_2016,2945,4569,35.54388268767783,64.45611731232216,44808,26830,retina_retina_iter1_macosko_2015_vs_shekhar_2016
+2025-07-11 02:05:57,retina,retina_iter1,Cones,macosko_2015,1868,shekhar_2016,48,1916,97.4947807933194,2.5052192066805845,44808,26830,retina_retina_iter1_macosko_2015_vs_shekhar_2016
+2025-07-11 02:05:57,retina,retina_iter1,Retinal ganglion cells,macosko_2015,432,shekhar_2016,0,432,100.0,0.0,44808,26830,retina_retina_iter1_macosko_2015_vs_shekhar_2016
+2025-07-11 02:05:57,retina,retina_iter1,Horizontal cells,macosko_2015,252,shekhar_2016,0,252,100.0,0.0,44808,26830,retina_retina_iter1_macosko_2015_vs_shekhar_2016
+2025-07-11 02:05:57,retina,retina_iter1,Vascular endothelium,macosko_2015,252,shekhar_2016,0,252,100.0,0.0,44808,26830,retina_retina_iter1_macosko_2015_vs_shekhar_2016
+2025-07-11 02:05:57,retina,retina_iter1,Fibroblasts,macosko_2015,85,shekhar_2016,0,85,100.0,0.0,44808,26830,retina_retina_iter1_macosko_2015_vs_shekhar_2016
+2025-07-11 02:05:57,retina,retina_iter1,Microglia,macosko_2015,67,shekhar_2016,0,67,100.0,0.0,44808,26830,retina_retina_iter1_macosko_2015_vs_shekhar_2016
+2025-07-11 02:05:57,retina,retina_iter1,Pericytes,macosko_2015,63,shekhar_2016,0,63,100.0,0.0,44808,26830,retina_retina_iter1_macosko_2015_vs_shekhar_2016
+2025-07-11 02:05:57,retina,retina_iter1,Astrocytes,macosko_2015,54,shekhar_2016,0,54,100.0,0.0,44808,26830,retina_retina_iter1_macosko_2015_vs_shekhar_2016
+2025-07-10 23:49:52,pancreas,pancreas_iter4,Alpha cells,xin_2016,886,wang_2016,190,1076,82.34200743494424,17.657992565055764,1492,328,pancreas_pancreas_iter4_xin_2016_vs_wang_2016
+2025-07-10 23:49:52,pancreas,pancreas_iter4,Beta cells,xin_2016,472,wang_2016,111,583,80.96054888507719,19.03945111492281,1492,328,pancreas_pancreas_iter4_xin_2016_vs_wang_2016
+2025-07-10 23:49:52,pancreas,pancreas_iter4,PP cells,xin_2016,85,wang_2016,18,103,82.52427184466019,17.475728155339805,1492,328,pancreas_pancreas_iter4_xin_2016_vs_wang_2016
+2025-07-10 23:49:52,pancreas,pancreas_iter4,Delta cells,xin_2016,49,wang_2016,9,58,84.48275862068965,15.517241379310343,1492,328,pancreas_pancreas_iter4_xin_2016_vs_wang_2016
+2025-07-10 23:39:43,pancreas,pancreas_iter3,Alpha cells,muraro_2016,812,xin_2016,886,1698,47.82096584216725,52.179034157832746,2122,1492,pancreas_pancreas_iter3_muraro_2016_vs_xin_2016
+2025-07-10 23:39:43,pancreas,pancreas_iter3,Beta cells,muraro_2016,448,xin_2016,472,920,48.69565217391305,51.30434782608696,2122,1492,pancreas_pancreas_iter3_muraro_2016_vs_xin_2016
+2025-07-10 23:39:43,pancreas,pancreas_iter3,Ductal cells,muraro_2016,245,xin_2016,0,245,100.0,0.0,2122,1492,pancreas_pancreas_iter3_muraro_2016_vs_xin_2016
+2025-07-10 23:39:43,pancreas,pancreas_iter3,Delta cells,muraro_2016,193,xin_2016,49,242,79.75206611570248,20.24793388429752,2122,1492,pancreas_pancreas_iter3_muraro_2016_vs_xin_2016
+2025-07-10 23:39:43,pancreas,pancreas_iter3,Acinar cells,muraro_2016,219,xin_2016,0,219,100.0,0.0,2122,1492,pancreas_pancreas_iter3_muraro_2016_vs_xin_2016
+2025-07-10 23:39:43,pancreas,pancreas_iter3,PP cells,muraro_2016,101,xin_2016,85,186,54.3010752688172,45.69892473118279,2122,1492,pancreas_pancreas_iter3_muraro_2016_vs_xin_2016
+2025-07-10 23:39:43,pancreas,pancreas_iter3,PaSC,muraro_2016,80,xin_2016,0,80,100.0,0.0,2122,1492,pancreas_pancreas_iter3_muraro_2016_vs_xin_2016
+2025-07-10 23:39:43,pancreas,pancreas_iter3,Endothelial cell,muraro_2016,21,xin_2016,0,21,100.0,0.0,2122,1492,pancreas_pancreas_iter3_muraro_2016_vs_xin_2016
+2025-07-10 23:39:43,pancreas,pancreas_iter3,Other,muraro_2016,3,xin_2016,0,3,100.0,0.0,2122,1492,pancreas_pancreas_iter3_muraro_2016_vs_xin_2016
+2025-07-10 23:25:05,pancreas,pancreas_iter2,Alpha cells,segerstolpe_2016,886,muraro_2016,812,1698,52.179034157832746,47.82096584216725,2127,2122,pancreas_pancreas_iter2_segerstolpe_2016_vs_muraro_2016
+2025-07-10 23:25:05,pancreas,pancreas_iter2,Beta cells,segerstolpe_2016,270,muraro_2016,448,718,37.60445682451253,62.39554317548747,2127,2122,pancreas_pancreas_iter2_segerstolpe_2016_vs_muraro_2016
+2025-07-10 23:25:05,pancreas,pancreas_iter2,Ductal cells,segerstolpe_2016,386,muraro_2016,245,631,61.17274167987322,38.82725832012678,2127,2122,pancreas_pancreas_iter2_segerstolpe_2016_vs_muraro_2016
+2025-07-10 23:25:05,pancreas,pancreas_iter2,Acinar cells,segerstolpe_2016,185,muraro_2016,219,404,45.79207920792079,54.207920792079214,2127,2122,pancreas_pancreas_iter2_segerstolpe_2016_vs_muraro_2016
+2025-07-10 23:25:05,pancreas,pancreas_iter2,Delta cells,segerstolpe_2016,114,muraro_2016,193,307,37.13355048859935,62.866449511400646,2127,2122,pancreas_pancreas_iter2_segerstolpe_2016_vs_muraro_2016
+2025-07-10 23:25:05,pancreas,pancreas_iter2,PP cells,segerstolpe_2016,197,muraro_2016,101,298,66.10738255033557,33.89261744966443,2127,2122,pancreas_pancreas_iter2_segerstolpe_2016_vs_muraro_2016
+2025-07-10 23:25:05,pancreas,pancreas_iter2,PaSC,segerstolpe_2016,54,muraro_2016,80,134,40.298507462686565,59.70149253731343,2127,2122,pancreas_pancreas_iter2_segerstolpe_2016_vs_muraro_2016
+2025-07-10 23:25:05,pancreas,pancreas_iter2,Endothelial cell,segerstolpe_2016,16,muraro_2016,21,37,43.24324324324324,56.75675675675676,2127,2122,pancreas_pancreas_iter2_segerstolpe_2016_vs_muraro_2016
+2025-07-10 23:25:05,pancreas,pancreas_iter2,Other,segerstolpe_2016,19,muraro_2016,3,22,86.36363636363636,13.636363636363637,2127,2122,pancreas_pancreas_iter2_segerstolpe_2016_vs_muraro_2016
+2025-07-10 23:00:48,pancreas,pancreas_iter1,Alpha cells,baron_2016h,2326,segerstolpe_2016,886,3212,72.4159402241594,27.5840597758406,8569,2127,pancreas_pancreas_iter1_baron_2016h_vs_segerstolpe_2016
+2025-07-10 23:00:48,pancreas,pancreas_iter1,Beta cells,baron_2016h,2525,segerstolpe_2016,270,2795,90.33989266547408,9.66010733452594,8569,2127,pancreas_pancreas_iter1_baron_2016h_vs_segerstolpe_2016
+2025-07-10 23:00:48,pancreas,pancreas_iter1,Ductal cells,baron_2016h,1077,segerstolpe_2016,386,1463,73.61585782638414,26.38414217361586,8569,2127,pancreas_pancreas_iter1_baron_2016h_vs_segerstolpe_2016
+2025-07-10 23:00:48,pancreas,pancreas_iter1,Acinar cells,baron_2016h,958,segerstolpe_2016,185,1143,83.81452318460192,16.185476815398076,8569,2127,pancreas_pancreas_iter1_baron_2016h_vs_segerstolpe_2016
+2025-07-10 23:00:48,pancreas,pancreas_iter1,Delta cells,baron_2016h,601,segerstolpe_2016,114,715,84.05594405594405,15.944055944055943,8569,2127,pancreas_pancreas_iter1_baron_2016h_vs_segerstolpe_2016
+2025-07-10 23:00:48,pancreas,pancreas_iter1,PaSC,baron_2016h,457,segerstolpe_2016,54,511,89.43248532289628,10.567514677103718,8569,2127,pancreas_pancreas_iter1_baron_2016h_vs_segerstolpe_2016
+2025-07-10 23:00:48,pancreas,pancreas_iter1,PP cells,baron_2016h,255,segerstolpe_2016,197,452,56.41592920353983,43.584070796460175,8569,2127,pancreas_pancreas_iter1_baron_2016h_vs_segerstolpe_2016
+2025-07-10 23:00:48,pancreas,pancreas_iter1,Endothelial cell,baron_2016h,252,segerstolpe_2016,16,268,94.02985074626866,5.970149253731343,8569,2127,pancreas_pancreas_iter1_baron_2016h_vs_segerstolpe_2016
+2025-07-10 23:00:48,pancreas,pancreas_iter1,Other,baron_2016h,118,segerstolpe_2016,19,137,86.13138686131386,13.86861313868613,8569,2127,pancreas_pancreas_iter1_baron_2016h_vs_segerstolpe_2016
+2025-07-10 22:33:03,Ovary,Ovary_iter1,Cumulus cell_Car14 high(Ovary),ovary1_2018,192,ovary2_2018,410,602,31.893687707641195,68.10631229235881,2432,1896,Ovary_Ovary_iter1_ovary1_2018_vs_ovary2_2018
+2025-07-10 22:33:03,Ovary,Ovary_iter1,Small luteal cell(Ovary),ovary1_2018,472,ovary2_2018,86,558,84.58781362007169,15.412186379928317,2432,1896,Ovary_Ovary_iter1_ovary1_2018_vs_ovary2_2018
+2025-07-10 22:33:03,Ovary,Ovary_iter1,luteal cells(Ovary),ovary1_2018,477,ovary2_2018,46,523,91.20458891013384,8.795411089866157,2432,1896,Ovary_Ovary_iter1_ovary1_2018_vs_ovary2_2018
+2025-07-10 22:33:03,Ovary,Ovary_iter1,Stroma cell (Ovary),ovary1_2018,141,ovary2_2018,343,484,29.13223140495868,70.86776859504133,2432,1896,Ovary_Ovary_iter1_ovary1_2018_vs_ovary2_2018
+2025-07-10 22:33:03,Ovary,Ovary_iter1,Thecal cell(Ovary),ovary1_2018,243,ovary2_2018,230,473,51.37420718816068,48.625792811839325,2432,1896,Ovary_Ovary_iter1_ovary1_2018_vs_ovary2_2018
+2025-07-10 22:33:03,Ovary,Ovary_iter1,Cumulus cell_Ube2c high(Ovary),ovary1_2018,179,ovary2_2018,228,407,43.98034398034397,56.01965601965602,2432,1896,Ovary_Ovary_iter1_ovary1_2018_vs_ovary2_2018
+2025-07-10 22:33:03,Ovary,Ovary_iter1,Cumulus cell_Nupr1 high(Ovary),ovary1_2018,112,ovary2_2018,162,274,40.87591240875913,59.12408759124088,2432,1896,Ovary_Ovary_iter1_ovary1_2018_vs_ovary2_2018
+2025-07-10 22:33:03,Ovary,Ovary_iter1,Granulosa cell_Kctd14 high(Ovary),ovary1_2018,111,ovary2_2018,130,241,46.058091286307054,53.94190871369295,2432,1896,Ovary_Ovary_iter1_ovary1_2018_vs_ovary2_2018
+2025-07-10 22:33:03,Ovary,Ovary_iter1,Granulosa cell_Inhba high(Ovary),ovary1_2018,117,ovary2_2018,119,236,49.57627118644068,50.42372881355932,2432,1896,Ovary_Ovary_iter1_ovary1_2018_vs_ovary2_2018
+2025-07-10 22:33:03,Ovary,Ovary_iter1,Large luteal cell(Ovary),ovary1_2018,162,ovary2_2018,44,206,78.64077669902912,21.35922330097087,2432,1896,Ovary_Ovary_iter1_ovary1_2018_vs_ovary2_2018
+2025-07-10 22:33:03,Ovary,Ovary_iter1,Ovarian vascular surface endothelium cell(Ovary),ovary1_2018,94,ovary2_2018,59,153,61.43790849673203,38.56209150326798,2432,1896,Ovary_Ovary_iter1_ovary1_2018_vs_ovary2_2018
+2025-07-10 22:33:03,Ovary,Ovary_iter1,Macrophage_Lyz2 high(Ovary),ovary1_2018,67,ovary2_2018,20,87,77.01149425287356,22.988505747126435,2432,1896,Ovary_Ovary_iter1_ovary1_2018_vs_ovary2_2018
+2025-07-10 22:33:03,Ovary,Ovary_iter1,Ovarian surface epithelium cell(Ovary),ovary1_2018,65,ovary2_2018,19,84,77.38095238095238,22.61904761904762,2432,1896,Ovary_Ovary_iter1_ovary1_2018_vs_ovary2_2018
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,T cell_Ccl5 high(Small-Intestine),SmallIntestine1,648,SmallIntestine2,8,656,98.78048780487804,1.2195121951219512,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,T cell_Cd7 high(Small-Intestine),SmallIntestine1,604,SmallIntestine2,5,609,99.17898193760264,0.8210180623973727,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,B cell_Jchain high(Small-Intestine),SmallIntestine1,39,SmallIntestine2,539,578,6.747404844290658,93.25259515570934,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,Erythroblast(Small-Intestine),SmallIntestine1,535,SmallIntestine2,1,536,99.81343283582088,0.1865671641791044,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,Epithelial cell_Kcne3 high(Small-Intestine),SmallIntestine1,98,SmallIntestine2,235,333,29.429429429429423,70.57057057057057,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,Epithelium of small intestinal villi_Fabp1 high(Small-Intestine),SmallIntestine1,77,SmallIntestine2,244,321,23.98753894080997,76.01246105919003,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,Epithelium of small intestinal villi_Fabp6 high(Small-Intestine),SmallIntestine1,47,SmallIntestine2,209,256,18.359375,81.640625,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,T cell_Icos high(Small-Intestine),SmallIntestine1,194,SmallIntestine2,22,216,89.81481481481481,10.185185185185183,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,Paneth cell(Small-Intestine),SmallIntestine1,163,SmallIntestine2,46,209,77.99043062200957,22.00956937799043,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,Epithelium of small intestinal villi_Gm23935 high(Small-Intestine),SmallIntestine1,202,SmallIntestine2,4,206,98.05825242718448,1.9417475728155336,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,Columnar epithelium(Small-Intestine),SmallIntestine1,140,SmallIntestine2,60,200,70.0,30.0,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,B cell_Ms4a1 high(Small-Intestine),SmallIntestine1,86,SmallIntestine2,53,139,61.87050359712231,38.1294964028777,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,B cell_Ighd high(Small-Intestine),SmallIntestine1,94,SmallIntestine2,16,110,85.45454545454545,14.545454545454543,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,Macrophage_Apoe high(Small-Intestine),SmallIntestine1,1,SmallIntestine2,107,108,0.9259259259259258,99.07407407407408,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,Epithelium of small intestinal villi_S100g high(Small-Intestine),SmallIntestine1,96,SmallIntestine2,0,96,100.0,0.0,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,B cell_Igkv12-46 high(Small-Intestine),SmallIntestine1,88,SmallIntestine2,4,92,95.65217391304348,4.3478260869565215,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,Macrophage_G0s2 high(Small-Intestine),SmallIntestine1,86,SmallIntestine2,0,86,100.0,0.0,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,Epithelium of small intestinal villi_mt-Nd1 high(Small-Intestine),SmallIntestine1,46,SmallIntestine2,28,74,62.16216216216216,37.83783783783784,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,T cell_Ms4a4b high(Small-Intestine),SmallIntestine1,60,SmallIntestine2,0,60,100.0,0.0,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,Dendrtic cell_Cst3 high(Small-Intestine),SmallIntestine1,16,SmallIntestine2,36,52,30.76923076923077,69.23076923076923,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,Dendritic cell_Siglech high(Small-Intestine),SmallIntestine1,44,SmallIntestine2,6,50,88.0,12.0,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,Epithelial cell_Sh2d6 high(Small-Intestine),SmallIntestine1,11,SmallIntestine2,18,29,37.93103448275862,62.06896551724138,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,S cell_Chgb high(Small-Intestine),SmallIntestine1,18,SmallIntestine2,6,24,75.0,25.0,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,Stromal cell_Dcn high(Small-Intestine),SmallIntestine1,14,SmallIntestine2,5,19,73.68421052631578,26.31578947368421,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,S cell_Gip high(Small-Intestine),SmallIntestine1,9,SmallIntestine2,9,18,50.0,50.0,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,Stromal cell_Adamdec1 high(Small-Intestine),SmallIntestine1,6,SmallIntestine2,10,16,37.5,62.5,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,Mast cell(Small-Intestine),SmallIntestine1,9,SmallIntestine2,0,9,100.0,0.0,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-08 13:21:27,Small-Intestine,Small-Intestine_iter1,Macrophage_Cxcl2 high(Small-Intestine),SmallIntestine1,7,SmallIntestine2,0,7,100.0,0.0,3438,1671,Small-Intestine_Small-Intestine_iter1_SmallIntestine1_vs_SmallIntestine2
+2025-07-07 23:51:44,Uterus,integrated,Stromal cell_Hsd11b2 high(Uterus),Uterus1,561,Uterus2,2,563,99.64476021314388,0.3552397868561279,2035,1065,Uterus_integrated_Uterus1_vs_Uterus2
+2025-07-07 23:51:44,Uterus,integrated,Stromal cell_Ccl11 high(Uterus),Uterus1,485,Uterus2,4,489,99.18200408997954,0.81799591002045,2035,1065,Uterus_integrated_Uterus1_vs_Uterus2
+2025-07-07 23:51:44,Uterus,integrated,Stromal cell_Cxcl14 high(Uterus),Uterus1,4,Uterus2,441,445,0.8988764044943821,99.1011235955056,2035,1065,Uterus_integrated_Uterus1_vs_Uterus2
+2025-07-07 23:51:44,Uterus,integrated,Stromal cell_Has1 high(Uterus),Uterus1,261,Uterus2,7,268,97.38805970149254,2.6119402985074625,2035,1065,Uterus_integrated_Uterus1_vs_Uterus2
+2025-07-07 23:51:44,Uterus,integrated,Macrophage(Uterus),Uterus1,91,Uterus2,156,247,36.84210526315789,63.1578947368421,2035,1065,Uterus_integrated_Uterus1_vs_Uterus2
+2025-07-07 23:51:44,Uterus,integrated,Endothelial cell_Tm4sf1 high(Uterus),Uterus1,8,Uterus2,228,236,3.389830508474576,96.61016949152544,2035,1065,Uterus_integrated_Uterus1_vs_Uterus2
+2025-07-07 23:51:44,Uterus,integrated,Glandular epithelium_Sprr2f high(Uterus),Uterus1,182,Uterus2,5,187,97.32620320855617,2.6737967914438503,2035,1065,Uterus_integrated_Uterus1_vs_Uterus2
+2025-07-07 23:51:44,Uterus,integrated,NK cell(Uterus),Uterus1,160,Uterus2,26,186,86.02150537634408,13.978494623655912,2035,1065,Uterus_integrated_Uterus1_vs_Uterus2
+2025-07-07 23:51:44,Uterus,integrated,Dendritic cell(Uterus),Uterus1,69,Uterus2,62,131,52.67175572519084,47.32824427480916,2035,1065,Uterus_integrated_Uterus1_vs_Uterus2
+2025-07-07 23:51:44,Uterus,integrated,Stromal cell_Gm23935 high(Uterus),Uterus1,87,Uterus2,3,90,96.66666666666669,3.333333333333333,2035,1065,Uterus_integrated_Uterus1_vs_Uterus2
+2025-07-07 23:51:44,Uterus,integrated,Monocyte(Uterus),Uterus1,64,Uterus2,14,78,82.05128205128204,17.94871794871795,2035,1065,Uterus_integrated_Uterus1_vs_Uterus2
+2025-07-07 23:51:44,Uterus,integrated,Granulocyte(Uterus),Uterus1,26,Uterus2,50,76,34.21052631578947,65.78947368421053,2035,1065,Uterus_integrated_Uterus1_vs_Uterus2
+2025-07-07 23:51:44,Uterus,integrated,Muscle cell_Pcp4 high(Uterus),Uterus1,7,Uterus2,27,34,20.588235294117645,79.41176470588235,2035,1065,Uterus_integrated_Uterus1_vs_Uterus2
+2025-07-07 23:51:44,Uterus,integrated,Endothelial cell_Cldn5 high(Uterus),Uterus1,7,Uterus2,22,29,24.13793103448276,75.86206896551724,2035,1065,Uterus_integrated_Uterus1_vs_Uterus2
+2025-07-07 23:51:44,Uterus,integrated,Keratinocyte(Uterus),Uterus1,9,Uterus2,16,25,36.0,64.0,2035,1065,Uterus_integrated_Uterus1_vs_Uterus2
+2025-07-07 23:51:44,Uterus,integrated,B cell(Uterus),Uterus1,14,Uterus2,2,16,87.5,12.5,2035,1065,Uterus_integrated_Uterus1_vs_Uterus2
+2025-07-07 03:53:25,Uterus,Uterus_iter1,Stromal cell_Hsd11b2 high(Uterus),Uterus1,561,Uterus2,2,563,99.64476021314388,0.3552397868561279,2035,1065,Uterus_Uterus_iter1_Uterus1_vs_Uterus2
+2025-07-07 03:53:25,Uterus,Uterus_iter1,Stromal cell_Ccl11 high(Uterus),Uterus1,485,Uterus2,4,489,99.18200408997954,0.81799591002045,2035,1065,Uterus_Uterus_iter1_Uterus1_vs_Uterus2
+2025-07-07 03:53:25,Uterus,Uterus_iter1,Stromal cell_Cxcl14 high(Uterus),Uterus1,4,Uterus2,441,445,0.8988764044943821,99.1011235955056,2035,1065,Uterus_Uterus_iter1_Uterus1_vs_Uterus2
+2025-07-07 03:53:25,Uterus,Uterus_iter1,Stromal cell_Has1 high(Uterus),Uterus1,261,Uterus2,7,268,97.38805970149254,2.6119402985074625,2035,1065,Uterus_Uterus_iter1_Uterus1_vs_Uterus2
+2025-07-07 03:53:25,Uterus,Uterus_iter1,Macrophage(Uterus),Uterus1,91,Uterus2,156,247,36.84210526315789,63.1578947368421,2035,1065,Uterus_Uterus_iter1_Uterus1_vs_Uterus2
+2025-07-07 03:53:25,Uterus,Uterus_iter1,Endothelial cell_Tm4sf1 high(Uterus),Uterus1,8,Uterus2,228,236,3.389830508474576,96.61016949152544,2035,1065,Uterus_Uterus_iter1_Uterus1_vs_Uterus2
+2025-07-07 03:53:25,Uterus,Uterus_iter1,Glandular epithelium_Sprr2f high(Uterus),Uterus1,182,Uterus2,5,187,97.32620320855617,2.6737967914438503,2035,1065,Uterus_Uterus_iter1_Uterus1_vs_Uterus2
+2025-07-07 03:53:25,Uterus,Uterus_iter1,NK cell(Uterus),Uterus1,160,Uterus2,26,186,86.02150537634408,13.978494623655912,2035,1065,Uterus_Uterus_iter1_Uterus1_vs_Uterus2
+2025-07-07 03:53:25,Uterus,Uterus_iter1,Dendritic cell(Uterus),Uterus1,69,Uterus2,62,131,52.67175572519084,47.32824427480916,2035,1065,Uterus_Uterus_iter1_Uterus1_vs_Uterus2
+2025-07-07 03:53:25,Uterus,Uterus_iter1,Stromal cell_Gm23935 high(Uterus),Uterus1,87,Uterus2,3,90,96.66666666666669,3.333333333333333,2035,1065,Uterus_Uterus_iter1_Uterus1_vs_Uterus2
+2025-07-07 03:53:25,Uterus,Uterus_iter1,Monocyte(Uterus),Uterus1,64,Uterus2,14,78,82.05128205128204,17.94871794871795,2035,1065,Uterus_Uterus_iter1_Uterus1_vs_Uterus2
+2025-07-07 03:53:25,Uterus,Uterus_iter1,Granulocyte(Uterus),Uterus1,26,Uterus2,50,76,34.21052631578947,65.78947368421053,2035,1065,Uterus_Uterus_iter1_Uterus1_vs_Uterus2
+2025-07-07 03:53:25,Uterus,Uterus_iter1,Muscle cell_Pcp4 high(Uterus),Uterus1,7,Uterus2,27,34,20.588235294117645,79.41176470588235,2035,1065,Uterus_Uterus_iter1_Uterus1_vs_Uterus2
+2025-07-07 03:53:25,Uterus,Uterus_iter1,Endothelial cell_Cldn5 high(Uterus),Uterus1,7,Uterus2,22,29,24.13793103448276,75.86206896551724,2035,1065,Uterus_Uterus_iter1_Uterus1_vs_Uterus2
+2025-07-07 03:53:25,Uterus,Uterus_iter1,Keratinocyte(Uterus),Uterus1,9,Uterus2,16,25,36.0,64.0,2035,1065,Uterus_Uterus_iter1_Uterus1_vs_Uterus2
+2025-07-07 03:53:25,Uterus,Uterus_iter1,B cell(Uterus),Uterus1,14,Uterus2,2,16,87.5,12.5,2035,1065,Uterus_Uterus_iter1_Uterus1_vs_Uterus2
+2025-07-07 03:40:59,Ovary,Ovary_iter1,Cumulus cell_Car14 high(Ovary),Ovary1,192,Ovary2,410,602,31.893687707641195,68.10631229235881,2432,1896,Ovary_Ovary_iter1_Ovary1_vs_Ovary2
+2025-07-07 03:40:59,Ovary,Ovary_iter1,Small luteal cell(Ovary),Ovary1,472,Ovary2,86,558,84.58781362007169,15.412186379928317,2432,1896,Ovary_Ovary_iter1_Ovary1_vs_Ovary2
+2025-07-07 03:40:59,Ovary,Ovary_iter1,luteal cells(Ovary),Ovary1,477,Ovary2,46,523,91.20458891013384,8.795411089866157,2432,1896,Ovary_Ovary_iter1_Ovary1_vs_Ovary2
+2025-07-07 03:40:59,Ovary,Ovary_iter1,Stroma cell (Ovary),Ovary1,141,Ovary2,343,484,29.13223140495868,70.86776859504133,2432,1896,Ovary_Ovary_iter1_Ovary1_vs_Ovary2
+2025-07-07 03:40:59,Ovary,Ovary_iter1,Thecal cell(Ovary),Ovary1,243,Ovary2,230,473,51.37420718816068,48.625792811839325,2432,1896,Ovary_Ovary_iter1_Ovary1_vs_Ovary2
+2025-07-07 03:40:59,Ovary,Ovary_iter1,Cumulus cell_Ube2c high(Ovary),Ovary1,179,Ovary2,228,407,43.98034398034397,56.01965601965602,2432,1896,Ovary_Ovary_iter1_Ovary1_vs_Ovary2
+2025-07-07 03:40:59,Ovary,Ovary_iter1,Cumulus cell_Nupr1 high(Ovary),Ovary1,112,Ovary2,162,274,40.87591240875913,59.12408759124088,2432,1896,Ovary_Ovary_iter1_Ovary1_vs_Ovary2
+2025-07-07 03:40:59,Ovary,Ovary_iter1,Granulosa cell_Kctd14 high(Ovary),Ovary1,111,Ovary2,130,241,46.058091286307054,53.94190871369295,2432,1896,Ovary_Ovary_iter1_Ovary1_vs_Ovary2
+2025-07-07 03:40:59,Ovary,Ovary_iter1,Granulosa cell_Inhba high(Ovary),Ovary1,117,Ovary2,119,236,49.57627118644068,50.42372881355932,2432,1896,Ovary_Ovary_iter1_Ovary1_vs_Ovary2
+2025-07-07 03:40:59,Ovary,Ovary_iter1,Large luteal cell(Ovary),Ovary1,162,Ovary2,44,206,78.64077669902912,21.35922330097087,2432,1896,Ovary_Ovary_iter1_Ovary1_vs_Ovary2
+2025-07-07 03:40:59,Ovary,Ovary_iter1,Ovarian vascular surface endothelium cell(Ovary),Ovary1,94,Ovary2,59,153,61.43790849673203,38.56209150326798,2432,1896,Ovary_Ovary_iter1_Ovary1_vs_Ovary2
+2025-07-07 03:40:59,Ovary,Ovary_iter1,Macrophage_Lyz2 high(Ovary),Ovary1,67,Ovary2,20,87,77.01149425287356,22.988505747126435,2432,1896,Ovary_Ovary_iter1_Ovary1_vs_Ovary2
+2025-07-07 03:40:59,Ovary,Ovary_iter1,Ovarian surface epithelium cell(Ovary),Ovary1,65,Ovary2,19,84,77.38095238095238,22.61904761904762,2432,1896,Ovary_Ovary_iter1_Ovary1_vs_Ovary2
+2025-07-07 03:03:59,Testis,Testis_iter1,Elongating spermatid(Testis),Testis2,4282,Testis1,44,4326,98.9828941285252,1.0171058714748036,11789,2216,Testis_Testis_iter1_Testis2_vs_Testis1
+2025-07-07 03:03:59,Testis,Testis_iter1,Spermatocyte_Calm2 high(Testis),Testis2,1019,Testis1,40,1059,96.22285174693108,3.777148253068933,11789,2216,Testis_Testis_iter1_Testis2_vs_Testis1
+2025-07-07 03:03:59,Testis,Testis_iter1,Spermatogonia_1700001P01Rik high(Testis),Testis2,983,Testis1,4,987,99.59473150962512,0.4052684903748734,11789,2216,Testis_Testis_iter1_Testis2_vs_Testis1
+2025-07-07 03:03:59,Testis,Testis_iter1,Spermatids_Cst13 high(Testis),Testis2,660,Testis1,170,830,79.51807228915662,20.48192771084337,11789,2216,Testis_Testis_iter1_Testis2_vs_Testis1
+2025-07-07 03:03:59,Testis,Testis_iter1,Spermatocyte_Slc2a3 high(Testis),Testis2,189,Testis1,627,816,23.161764705882355,76.83823529411765,11789,2216,Testis_Testis_iter1_Testis2_vs_Testis1
+2025-07-07 03:03:59,Testis,Testis_iter1,Spermatocyte_Mesp1 high(Testis),Testis2,769,Testis1,13,782,98.3375959079284,1.6624040920716114,11789,2216,Testis_Testis_iter1_Testis2_vs_Testis1
+2025-07-07 03:03:59,Testis,Testis_iter1,Spermatids_Tnp1 high(Testis),Testis2,651,Testis1,105,756,86.11111111111111,13.88888888888889,11789,2216,Testis_Testis_iter1_Testis2_vs_Testis1
+2025-07-07 03:03:59,Testis,Testis_iter1,Spermatids_1700016P04Rik high(Testis),Testis2,643,Testis1,12,655,98.1679389312977,1.8320610687022905,11789,2216,Testis_Testis_iter1_Testis2_vs_Testis1
+2025-07-07 03:03:59,Testis,Testis_iter1,Preleptotene spermatogonia(Testis),Testis2,602,Testis1,35,637,94.5054945054945,5.494505494505495,11789,2216,Testis_Testis_iter1_Testis2_vs_Testis1
+2025-07-07 03:03:59,Testis,Testis_iter1,Spermatocyte_Cabs1 high(Testis),Testis2,375,Testis1,153,528,71.02272727272727,28.97727272727273,11789,2216,Testis_Testis_iter1_Testis2_vs_Testis1
+2025-07-07 03:03:59,Testis,Testis_iter1,Spermatocyte_1700001F09Rik high(Testis),Testis2,67,Testis1,434,501,13.373253493013973,86.62674650698602,11789,2216,Testis_Testis_iter1_Testis2_vs_Testis1
+2025-07-07 03:03:59,Testis,Testis_iter1,Pre-Sertoli cell_Cst9 high(Testis),Testis2,445,Testis1,20,465,95.6989247311828,4.301075268817205,11789,2216,Testis_Testis_iter1_Testis2_vs_Testis1
+2025-07-07 03:03:59,Testis,Testis_iter1,Leydig cell(Testis),Testis2,437,Testis1,25,462,94.5887445887446,5.411255411255411,11789,2216,Testis_Testis_iter1_Testis2_vs_Testis1
+2025-07-07 03:03:59,Testis,Testis_iter1,Spermatids_Hmgb4 high(Testis),Testis2,89,Testis1,240,329,27.0516717325228,72.94832826747721,11789,2216,Testis_Testis_iter1_Testis2_vs_Testis1
+2025-07-07 03:03:59,Testis,Testis_iter1,Sertoli cell(Testis),Testis2,213,Testis1,56,269,79.182156133829,20.817843866171003,11789,2216,Testis_Testis_iter1_Testis2_vs_Testis1
+2025-07-07 03:03:59,Testis,Testis_iter1,Macrophage_Lyz2 high(Testis),Testis2,177,Testis1,28,205,86.34146341463415,13.658536585365855,11789,2216,Testis_Testis_iter1_Testis2_vs_Testis1
+2025-07-07 03:03:59,Testis,Testis_iter1,Spermatogonia_Tbc1d23 high(Testis),Testis2,67,Testis1,113,180,37.22222222222222,62.77777777777778,11789,2216,Testis_Testis_iter1_Testis2_vs_Testis1
+2025-07-07 03:03:59,Testis,Testis_iter1,Erythroblast_Hbb-bs high(Testis),Testis2,38,Testis1,81,119,31.93277310924369,68.0672268907563,11789,2216,Testis_Testis_iter1_Testis2_vs_Testis1
+2025-07-07 03:03:59,Testis,Testis_iter1,Pre-Sertoli cell_Ctsl high(Testis),Testis2,83,Testis1,16,99,83.83838383838383,16.161616161616163,11789,2216,Testis_Testis_iter1_Testis2_vs_Testis1
+2025-07-07 02:32:50,Lung,Lung_iter1,AT2 Cell(Lung),Lung1,928,Lung2,365,1293,71.77107501933489,28.22892498066512,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,B Cell(Lung),Lung1,167,Lung2,130,297,56.22895622895623,43.77104377104377,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Alveolar macrophage_Ear2 high(Lung),Lung1,181,Lung2,111,292,61.98630136986301,38.013698630136986,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,T Cell_Cd8b1 high(Lung),Lung1,211,Lung2,70,281,75.08896797153025,24.91103202846975,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Stromal cell_Dcn high(Lung),Lung1,121,Lung2,28,149,81.20805369127517,18.79194630872483,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Plasmacytoid dendritic cell(Lung),Lung1,79,Lung2,58,137,57.66423357664233,42.33576642335766,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,NK Cell(Lung),Lung1,64,Lung2,59,123,52.03252032520326,47.96747967479675,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,AT1 Cell(Lung),Lung1,83,Lung2,40,123,67.47967479674797,32.52032520325203,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Stromal cell_Inmt high(Lung),Lung1,83,Lung2,34,117,70.94017094017094,29.059829059829063,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Interstitial macrophage(Lung),Lung1,57,Lung2,54,111,51.35135135135135,48.64864864864865,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Endothelial cell_Tmem100 high(Lung),Lung1,54,Lung2,48,102,52.94117647058824,47.05882352941176,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Dendritic cell_Naaa high(Lung),Lung1,58,Lung2,32,90,64.44444444444444,35.55555555555556,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Eosinophil granulocyte(Lung),Lung1,42,Lung2,44,86,48.837209302325576,51.16279069767442,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Conventional dendritic cell_Mgl2 high(Lung),Lung1,46,Lung2,39,85,54.11764705882353,45.88235294117647,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Nuocyte(Lung),Lung1,41,Lung2,35,76,53.94736842105263,46.05263157894737,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Endothelial cell_Kdr high(Lung),Lung1,40,Lung2,31,71,56.33802816901409,43.66197183098591,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Conventional dendritic cell_Gngt2 high(Lung),Lung1,32,Lung2,39,71,45.07042253521127,54.929577464788736,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Clara Cell(Lung),Lung1,20,Lung2,40,60,33.33333333333333,66.66666666666666,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Ciliated cell(Lung),Lung1,17,Lung2,41,58,29.310344827586203,70.6896551724138,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Neutrophil granulocyte(Lung),Lung1,32,Lung2,18,50,64.0,36.0,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Endothelial cells_Vwf high(Lung),Lung1,28,Lung2,15,43,65.11627906976744,34.88372093023256,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Stromal cell_Acta2 high(Lung),Lung1,26,Lung2,13,39,66.66666666666666,33.33333333333333,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Dividing T cells(Lung),Lung1,25,Lung2,7,32,78.125,21.875,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Dividing cells(Lung),Lung1,11,Lung2,17,28,39.285714285714285,60.71428571428571,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Alveolar macrophage_Pclaf high(Lung),Lung1,10,Lung2,13,23,43.47826086956522,56.52173913043478,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Ig−producing B cell(Lung),Lung1,18,Lung2,4,22,81.81818181818183,18.181818181818183,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Dividing dendritic cells(Lung),Lung1,11,Lung2,9,20,55.00000000000001,45.0,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Conventional dendritic cell_Tubb5 high(Lung),Lung1,5,Lung2,10,15,33.33333333333333,66.66666666666666,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Conventional dendritic cell_H2-M2 high(Lung),Lung1,8,Lung2,3,11,72.72727272727273,27.27272727272727,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Monocyte progenitor cell(Lung),Lung1,8,Lung2,3,11,72.72727272727273,27.27272727272727,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:32:50,Lung,Lung_iter1,Basophil(Lung),Lung1,6,Lung2,4,10,60.0,40.0,2512,1414,Lung_Lung_iter1_Lung1_vs_Lung2
+2025-07-07 02:06:44,pancreas,pancreas_iter4,Alpha cells,xin_2016,886,wang_transformed,190,1076,82.34200743494424,17.657992565055764,1492,328,pancreas_pancreas_iter4_xin_2016_vs_wang_transformed
+2025-07-07 02:06:44,pancreas,pancreas_iter4,Beta cells,xin_2016,472,wang_transformed,111,583,80.96054888507719,19.03945111492281,1492,328,pancreas_pancreas_iter4_xin_2016_vs_wang_transformed
+2025-07-07 02:06:44,pancreas,pancreas_iter4,PP cells,xin_2016,85,wang_transformed,18,103,82.52427184466019,17.475728155339805,1492,328,pancreas_pancreas_iter4_xin_2016_vs_wang_transformed
+2025-07-07 02:06:44,pancreas,pancreas_iter4,Delta cells,xin_2016,49,wang_transformed,9,58,84.48275862068965,15.517241379310343,1492,328,pancreas_pancreas_iter4_xin_2016_vs_wang_transformed
+2025-07-07 01:57:37,pancreas,pancreas_iter3,Alpha cells,muraro_transformed,812,xin_2016,886,1698,47.82096584216725,52.179034157832746,2122,1492,pancreas_pancreas_iter3_muraro_transformed_vs_xin_2016
+2025-07-07 01:57:37,pancreas,pancreas_iter3,Beta cells,muraro_transformed,448,xin_2016,472,920,48.69565217391305,51.30434782608696,2122,1492,pancreas_pancreas_iter3_muraro_transformed_vs_xin_2016
+2025-07-07 01:57:37,pancreas,pancreas_iter3,Ductal cells,muraro_transformed,245,xin_2016,0,245,100.0,0.0,2122,1492,pancreas_pancreas_iter3_muraro_transformed_vs_xin_2016
+2025-07-07 01:57:37,pancreas,pancreas_iter3,Delta cells,muraro_transformed,193,xin_2016,49,242,79.75206611570248,20.24793388429752,2122,1492,pancreas_pancreas_iter3_muraro_transformed_vs_xin_2016
+2025-07-07 01:57:37,pancreas,pancreas_iter3,Acinar cells,muraro_transformed,219,xin_2016,0,219,100.0,0.0,2122,1492,pancreas_pancreas_iter3_muraro_transformed_vs_xin_2016
+2025-07-07 01:57:37,pancreas,pancreas_iter3,PP cells,muraro_transformed,101,xin_2016,85,186,54.3010752688172,45.69892473118279,2122,1492,pancreas_pancreas_iter3_muraro_transformed_vs_xin_2016
+2025-07-07 01:57:37,pancreas,pancreas_iter3,PaSC,muraro_transformed,80,xin_2016,0,80,100.0,0.0,2122,1492,pancreas_pancreas_iter3_muraro_transformed_vs_xin_2016
+2025-07-07 01:57:37,pancreas,pancreas_iter3,Endothelial cell,muraro_transformed,21,xin_2016,0,21,100.0,0.0,2122,1492,pancreas_pancreas_iter3_muraro_transformed_vs_xin_2016
+2025-07-07 01:57:37,pancreas,pancreas_iter3,Other,muraro_transformed,3,xin_2016,0,3,100.0,0.0,2122,1492,pancreas_pancreas_iter3_muraro_transformed_vs_xin_2016
+2025-07-07 01:44:58,pancreas,pancreas_iter2,Alpha cells,segerstolpe_transformed,886,muraro_transformed,812,1698,52.179034157832746,47.82096584216725,2127,2122,pancreas_pancreas_iter2_segerstolpe_transformed_vs_muraro_transformed
+2025-07-07 01:44:58,pancreas,pancreas_iter2,Beta cells,segerstolpe_transformed,270,muraro_transformed,448,718,37.60445682451253,62.39554317548747,2127,2122,pancreas_pancreas_iter2_segerstolpe_transformed_vs_muraro_transformed
+2025-07-07 01:44:58,pancreas,pancreas_iter2,Ductal cells,segerstolpe_transformed,386,muraro_transformed,245,631,61.17274167987322,38.82725832012678,2127,2122,pancreas_pancreas_iter2_segerstolpe_transformed_vs_muraro_transformed
+2025-07-07 01:44:58,pancreas,pancreas_iter2,Acinar cells,segerstolpe_transformed,185,muraro_transformed,219,404,45.79207920792079,54.207920792079214,2127,2122,pancreas_pancreas_iter2_segerstolpe_transformed_vs_muraro_transformed
+2025-07-07 01:44:58,pancreas,pancreas_iter2,Delta cells,segerstolpe_transformed,114,muraro_transformed,193,307,37.13355048859935,62.866449511400646,2127,2122,pancreas_pancreas_iter2_segerstolpe_transformed_vs_muraro_transformed
+2025-07-07 01:44:58,pancreas,pancreas_iter2,PP cells,segerstolpe_transformed,197,muraro_transformed,101,298,66.10738255033557,33.89261744966443,2127,2122,pancreas_pancreas_iter2_segerstolpe_transformed_vs_muraro_transformed
+2025-07-07 01:44:58,pancreas,pancreas_iter2,PaSC,segerstolpe_transformed,54,muraro_transformed,80,134,40.298507462686565,59.70149253731343,2127,2122,pancreas_pancreas_iter2_segerstolpe_transformed_vs_muraro_transformed
+2025-07-07 01:44:58,pancreas,pancreas_iter2,Endothelial cell,segerstolpe_transformed,16,muraro_transformed,21,37,43.24324324324324,56.75675675675676,2127,2122,pancreas_pancreas_iter2_segerstolpe_transformed_vs_muraro_transformed
+2025-07-07 01:44:58,pancreas,pancreas_iter2,Other,segerstolpe_transformed,19,muraro_transformed,3,22,86.36363636363636,13.636363636363637,2127,2122,pancreas_pancreas_iter2_segerstolpe_transformed_vs_muraro_transformed
+2025-07-07 01:21:08,pancreas,pancreas_iter1,Alpha cells,baron_2016h,2326,segerstolpe_transformed,886,3212,72.4159402241594,27.5840597758406,8569,2127,pancreas_pancreas_iter1_baron_2016h_vs_segerstolpe_transformed
+2025-07-07 01:21:08,pancreas,pancreas_iter1,Beta cells,baron_2016h,2525,segerstolpe_transformed,270,2795,90.33989266547408,9.66010733452594,8569,2127,pancreas_pancreas_iter1_baron_2016h_vs_segerstolpe_transformed
+2025-07-07 01:21:08,pancreas,pancreas_iter1,Ductal cells,baron_2016h,1077,segerstolpe_transformed,386,1463,73.61585782638414,26.38414217361586,8569,2127,pancreas_pancreas_iter1_baron_2016h_vs_segerstolpe_transformed
+2025-07-07 01:21:08,pancreas,pancreas_iter1,Acinar cells,baron_2016h,958,segerstolpe_transformed,185,1143,83.81452318460192,16.185476815398076,8569,2127,pancreas_pancreas_iter1_baron_2016h_vs_segerstolpe_transformed
+2025-07-07 01:21:08,pancreas,pancreas_iter1,Delta cells,baron_2016h,601,segerstolpe_transformed,114,715,84.05594405594405,15.944055944055943,8569,2127,pancreas_pancreas_iter1_baron_2016h_vs_segerstolpe_transformed
+2025-07-07 01:21:08,pancreas,pancreas_iter1,PaSC,baron_2016h,457,segerstolpe_transformed,54,511,89.43248532289628,10.567514677103718,8569,2127,pancreas_pancreas_iter1_baron_2016h_vs_segerstolpe_transformed
+2025-07-07 01:21:08,pancreas,pancreas_iter1,PP cells,baron_2016h,255,segerstolpe_transformed,197,452,56.41592920353983,43.584070796460175,8569,2127,pancreas_pancreas_iter1_baron_2016h_vs_segerstolpe_transformed
+2025-07-07 01:21:08,pancreas,pancreas_iter1,Endothelial cell,baron_2016h,252,segerstolpe_transformed,16,268,94.02985074626866,5.970149253731343,8569,2127,pancreas_pancreas_iter1_baron_2016h_vs_segerstolpe_transformed
+2025-07-07 01:21:08,pancreas,pancreas_iter1,Other,baron_2016h,118,segerstolpe_transformed,19,137,86.13138686131386,13.86861313868613,8569,2127,pancreas_pancreas_iter1_baron_2016h_vs_segerstolpe_transformed
+2025-07-06 16:57:21,Liver,Liver_iter1,Endothelial cell(Liver),Liver1,1196,Liver2,0,1196,100.0,0.0,4424,261,Liver_Liver_iter1_Liver1_vs_Liver2
+2025-07-06 16:57:21,Liver,Liver_iter1,Kuppfer cell(Liver),Liver1,1040,Liver2,6,1046,99.4263862332696,0.5736137667304015,4424,261,Liver_Liver_iter1_Liver1_vs_Liver2
+2025-07-06 16:57:21,Liver,Liver_iter1,Erythroblast_Hbb-bs high(Liver),Liver1,554,Liver2,1,555,99.81981981981984,0.1801801801801801,4424,261,Liver_Liver_iter1_Liver1_vs_Liver2
+2025-07-06 16:57:21,Liver,Liver_iter1,Dendritic cell_Cst3 high(Liver),Liver1,416,Liver2,6,422,98.5781990521327,1.4218009478672986,4424,261,Liver_Liver_iter1_Liver1_vs_Liver2
+2025-07-06 16:57:21,Liver,Liver_iter1,T cell_Trbc2 high(Liver),Liver1,218,Liver2,1,219,99.54337899543378,0.45662100456621,4424,261,Liver_Liver_iter1_Liver1_vs_Liver2
+2025-07-06 16:57:21,Liver,Liver_iter1,Granulocyte(Liver),Liver1,194,Liver2,0,194,100.0,0.0,4424,261,Liver_Liver_iter1_Liver1_vs_Liver2
+2025-07-06 16:57:21,Liver,Liver_iter1,Macrophage_Chil3 high(Liver),Liver1,190,Liver2,1,191,99.47643979057592,0.5235602094240838,4424,261,Liver_Liver_iter1_Liver1_vs_Liver2
+2025-07-06 16:57:21,Liver,Liver_iter1,Hepatocyte_Fabp1 high(Liver),Liver1,9,Liver2,140,149,6.04026845637584,93.95973154362416,4424,261,Liver_Liver_iter1_Liver1_vs_Liver2
+2025-07-06 16:57:21,Liver,Liver_iter1,Pericentral (PC) hepatocytes(Liver),Liver1,118,Liver2,1,119,99.15966386554622,0.8403361344537815,4424,261,Liver_Liver_iter1_Liver1_vs_Liver2
+2025-07-06 16:57:21,Liver,Liver_iter1,T cell_Gzma high(Liver),Liver1,114,Liver2,0,114,100.0,0.0,4424,261,Liver_Liver_iter1_Liver1_vs_Liver2
+2025-07-06 16:57:21,Liver,Liver_iter1,Epithelia cell_Spp1 high(Liver),Liver1,21,Liver2,78,99,21.21212121212121,78.78787878787878,4424,261,Liver_Liver_iter1_Liver1_vs_Liver2
+2025-07-06 16:57:21,Liver,Liver_iter1,B cell_Fcmr high(Liver),Liver1,97,Liver2,0,97,100.0,0.0,4424,261,Liver_Liver_iter1_Liver1_vs_Liver2
+2025-07-06 16:57:21,Liver,Liver_iter1,Dendritic cell_Siglech high(Liver),Liver1,89,Liver2,1,90,98.88888888888889,1.1111111111111112,4424,261,Liver_Liver_iter1_Liver1_vs_Liver2
+2025-07-06 16:57:21,Liver,Liver_iter1,Erythroblast_Hbb-bt high(Liver),Liver1,62,Liver2,0,62,100.0,0.0,4424,261,Liver_Liver_iter1_Liver1_vs_Liver2
+2025-07-06 16:57:21,Liver,Liver_iter1,B cell_Jchain high(Liver),Liver1,39,Liver2,4,43,90.69767441860463,9.30232558139535,4424,261,Liver_Liver_iter1_Liver1_vs_Liver2
+2025-07-06 16:57:21,Liver,Liver_iter1,Periportal (PP) hepatocyte(Liver),Liver1,23,Liver2,3,26,88.46153846153845,11.538461538461538,4424,261,Liver_Liver_iter1_Liver1_vs_Liver2
+2025-07-06 16:57:21,Liver,Liver_iter1,Stromal cell(Liver),Liver1,7,Liver2,11,18,38.88888888888889,61.11111111111112,4424,261,Liver_Liver_iter1_Liver1_vs_Liver2
+2025-07-06 16:57:21,Liver,Liver_iter1,Hepatocyte_mt-Nd4 high(Liver),Liver1,16,Liver2,0,16,100.0,0.0,4424,261,Liver_Liver_iter1_Liver1_vs_Liver2
+2025-07-06 16:57:21,Liver,Liver_iter1,Epithelial cell(Liver),Liver1,7,Liver2,8,15,46.66666666666666,53.333333333333336,4424,261,Liver_Liver_iter1_Liver1_vs_Liver2
+2025-07-06 16:57:21,Liver,Liver_iter1,Neutrophil_Ngp high(Liver),Liver1,14,Liver2,0,14,100.0,0.0,4424,261,Liver_Liver_iter1_Liver1_vs_Liver2

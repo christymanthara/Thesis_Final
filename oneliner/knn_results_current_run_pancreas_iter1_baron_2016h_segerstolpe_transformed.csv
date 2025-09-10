@@ -1,0 +1,2 @@
+Source Comparison,Metadata,uce,pca,scANVI,scVI,umap,pca_harmony,Pavlin t-SNE
+baron_2016h vs segerstolpe_transformed,Ref: human_pancreas(8569) | Query: human_pancreas(2127),0.847,0.932,0.962,0.951,0.665,0.961,0.953

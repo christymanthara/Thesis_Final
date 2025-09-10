@@ -1,0 +1,2 @@
+Source Comparison,Metadata,uce,pca,scANVI,scVI,umap,pca_harmony,Pavlin t-SNE
+Ovary1 vs Ovary2,Ref: mouse_Ovary(2432) | Query: mouse_Ovary(1896),0.541,0.781,0.908,0.708,0.759,0.793,0.180

@@ -1,0 +1,2 @@
+Source Comparison,Metadata,pca,scANVI,scVI,umap,pca_harmony
+SmallIntestine1 vs SmallIntestine2,Ref: mouse_Small-Intestine(3438) | Query: mouse_Small-Intestine(1671),0.847,0.655,0.519,0.344,0.549
