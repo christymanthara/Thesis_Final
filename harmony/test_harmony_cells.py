@@ -132,9 +132,6 @@ def run_harmony_correction_with_original_x(adata, batch_key, n_components=50, th
     # Remove genes with zero expression across all cells
     sc.pp.filter_genes(adata_harmony, min_cells=1)
     
-    # # Remove cells with zero expression across all genes
-    # sc.pp.filter_cells(adata_harmony, min_genes=1)
-    
     print(f"After filtering: {adata_harmony.shape}")
     
     # Fresh normalization from raw counts

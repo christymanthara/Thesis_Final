@@ -4,7 +4,7 @@ from sklearn.neighbors import KNeighborsClassifier
 from sklearn.metrics import accuracy_score
 from sklearn.model_selection import cross_val_score
 import matplotlib.pyplot as plt
-from .compute_tsne_embeddings import compute_tsne_embedding_pavlin, compute_tsne_transfer_combined_pavlin, compute_tsne_standard_combined
+from .compute_tsne_embeddings import compute_tsne_embedding_pavlin
 from .compute_tsne_embeddings import compute_tsne_embedding
 
 from .knn_plot_table_simple import create_results_table
