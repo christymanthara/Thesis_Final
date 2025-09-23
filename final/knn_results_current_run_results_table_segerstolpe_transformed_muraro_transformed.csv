@@ -1,2 +1,0 @@
-Source Comparison,Metadata,pca,scANVI,scVI,umap,pca_harmony
-segerstolpe_transformed vs muraro_transformed,Ref: human_pancreas(2127) | Query: human_pancreas(2122),0.952,0.962,0.957,0.613,0.957
