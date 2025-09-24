@@ -18,8 +18,6 @@ from harmony.test_harmony_cells import run_harmony_correction_with_original_x
 from simple_code.knn_plot_table_simple import create_results_table
 from simple_code.pavlin_preprocess_anndata import process_single_anndata
 from simple_code.pavlin_plot_on_top_anndata import transform_tsne_single
-# from simple_code.knn_plot_test_integrated_plot import compute_knn_tsne_simple_with_transformation_plots
-# from simple_code.knn_plot_test_integrated_plot_met import compute_knn_tsne_simple_with_transformation_plots
 from simple_code.knn_plot_test_integrated_plot_met2 import compute_knn_tsne_simple_with_transformation_plots #for checking the tsne problem
 from simple_code.pavlin_preprocess_anndata_umap import process_single_anndata_umap
 from simple_code.pavlin_plot_on_top_anndata_umap import transform_umap_single
@@ -715,11 +713,10 @@ def run_core_pipeline_steps(file1_path, file2_path,
                            batch_key="source",
                            enable_pavlin=False,
                            enable_integrated=False,
-                           analysis_mode='standard',
                            context_name="pipeline"):
     """
     Core pipeline function that contains the common steps used by both 
-    run_simple_pipeline_robust_uce and process_tissue_group.
+    run_simple_pipeline_robust_with_uce and process_tissue_group.
     
     Parameters:
     -----------
@@ -737,8 +734,6 @@ def run_core_pipeline_steps(file1_path, file2_path,
         Whether to enable Pavlin's pipeline
     enable_integrated : bool
         Whether to enable integrated analysis
-    analysis_mode : str
-        Analysis mode ('standard', etc.)
     context_name : str
         Context name for logging (e.g., "pipeline", "tissue_iter1")
         
@@ -982,10 +977,10 @@ def run_core_pipeline_steps(file1_path, file2_path,
 
          # =================================================================
      # =================================================================
-    # STEP 1.5: CELL TYPE COUNT ANALYSIS
+    # STEP 1.1: CELL TYPE COUNT ANALYSIS
     # =================================================================
     print("\n" + "="*60)
-    print("STEP 1.5: CELL TYPE COUNT ANALYSIS")
+    print("STEP 1.1: CELL TYPE COUNT ANALYSIS")
     print("="*60)
     
     try:
@@ -1088,7 +1083,7 @@ def run_core_pipeline_steps(file1_path, file2_path,
             print(f"   {list(embedded_adata.obs.columns)}")
             raise Exception(f"Batch key '{batch_key}' not found")
         
-        adata_harmony = run_harmony_correction_with_original_x(embedded_adata, batch_key=batch_key)
+        adata_harmony = run_harmony_correction_with_original_x(embedded_adata, batch_key=batch_key, use_original_x=True)
         
         if adata_harmony is None:
             raise Exception("Harmony correction returned None")
@@ -1434,7 +1429,7 @@ def run_core_pipeline_steps(file1_path, file2_path,
     }
 
 
-def run_simple_pipeline_robust_uce(dataset1_path, dataset2_path,
+def run_simple_pipeline_robust_with_uce(dataset1_path, dataset2_path,
                                enable_pavlin=True,
                                enable_integrated=False,
                                analysis_mode='standard',
@@ -1602,7 +1597,7 @@ def run_simple_pipeline_with_monitoring_uce(dataset1_path, dataset2_path, **kwar
     
     try:
         # Run the robust pipeline
-        results = run_simple_pipeline_robust_uce(dataset1_path, dataset2_path, **kwargs)
+        results = run_simple_pipeline_robust_with_uce(dataset1_path, dataset2_path, **kwargs)
         
         monitor_memory_usage("at completion")
         return results
@@ -1752,7 +1747,7 @@ def main_robust_uce():
                 )
             else:
                 # Use the standard robust version
-                results_dict, df_query, df_reference, metadata = run_simple_pipeline_robust_uce(
+                results_dict, df_query, df_reference, metadata = run_simple_pipeline_robust_with_uce(
                     dataset1_path=dataset1_path,
                     dataset2_path=dataset2_path,
                     enable_uce=ENABLE_UCE,
