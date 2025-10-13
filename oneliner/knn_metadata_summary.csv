@@ -1,7 +1,0 @@
-Source Comparison,Reference Source,Query Source,Reference Tissue,Query Tissue,Reference Organism,Query Organism,Reference Cell Count,Query Cell Count,Metadata Display
-macosko_2015 vs shekhar_2016,macosko_2015,shekhar_2016,retina,retina,mouse,mouse,44808,26830,Ref: mouse_retina(44808) | Query: mouse_retina(26830)
-hrvatin_2018 vs chen_2017,hrvatin_2018,chen_2017,brain,brain,mouse,mouse,48266,9687,Ref: mouse_brain(48266) | Query: mouse_brain(9687)
-baron_2016h vs segerstolpe_transformed,baron_2016h,segerstolpe_transformed,pancreas,pancreas,human,human,8569,2127,Ref: human_pancreas(8569) | Query: human_pancreas(2127)
-segerstolpe_transformed vs muraro_transformed,segerstolpe_transformed,muraro_transformed,pancreas,pancreas,human,human,2127,2122,Ref: human_pancreas(2127) | Query: human_pancreas(2122)
-muraro_transformed vs xin_2016,muraro_transformed,xin_2016,pancreas,pancreas,human,human,2122,1492,Ref: human_pancreas(2122) | Query: human_pancreas(1492)
-xin_2016 vs wang_transformed,xin_2016,wang_transformed,pancreas,pancreas,human,human,1492,328,Ref: human_pancreas(1492) | Query: human_pancreas(328)

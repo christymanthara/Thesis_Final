@@ -1,2 +1,0 @@
-Source Comparison,Metadata,pca,scANVI,scVI,umap,pca_harmony
-xin_2016 vs wang_transformed,Ref: human_pancreas(1492) | Query: human_pancreas(328),0.976,0.942,0.942,0.851,0.954

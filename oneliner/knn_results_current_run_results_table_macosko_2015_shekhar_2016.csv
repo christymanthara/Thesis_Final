@@ -1,2 +1,0 @@
-Source Comparison,Metadata,pca,scANVI,scVI,umap,pca_harmony
-macosko_2015 vs shekhar_2016,Ref: mouse_retina(44808) | Query: mouse_retina(26830),0.998,0.999,0.983,0.743,0.977

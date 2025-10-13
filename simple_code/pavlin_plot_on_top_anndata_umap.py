@@ -385,20 +385,7 @@ def transform_umap_single(adata_path: str, new_path: str, results_table=None):
     
     # Transform new data using UMAP
     print("Computing UMAP transformation...")
-    # import umap
     
-    # Create UMAP object with same parameters as original
-    # umap_model = umap.UMAP(
-    #     n_neighbors=15,
-    #     min_dist=0.1,
-    #     n_components=2,
-    #     metric='cosine',
-    #     random_state=42
-    # )
-    
-    # Fit on reference data
-    # reference_data = adata.X.toarray() if sp.issparse(adata.X) else adata.X
-    # umap_model.fit(reference_data)
     
     # Transform new data
     print("Transforming new data...")

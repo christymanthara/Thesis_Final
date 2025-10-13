@@ -1,2 +1,0 @@
-Source Comparison,Metadata,uce,pca,scANVI,scVI,umap,pca_harmony,Pavlin t-SNE
-segerstolpe_transformed vs muraro_transformed,Ref: human_pancreas(2127) | Query: human_pancreas(2122),0.803,0.952,0.960,0.960,0.671,0.957,0.961
